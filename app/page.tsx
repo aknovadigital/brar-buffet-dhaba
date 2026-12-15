@@ -45,7 +45,7 @@ export default function HomePage() {
         </div>
         <Link href="/pricing" className="button button-gold">View buffet details <ArrowUpRight size={17}/></Link>
       </div>
-      <Photo src="food-starter.webp" alt="A signature Brar vegetarian starter" className="brar-experience-image"/>
+      <Photo src="interior-01.webp" alt="Brar restaurant dining room" className="brar-experience-image"/>
     </section>
 
     <section className="brar-gather">
@@ -55,7 +55,7 @@ export default function HomePage() {
       </div>
       <div className="brar-gather-grid">
         <article><Photo src="interior-02.webp" alt="Brar restaurant seating and dining interior"/><h3>Family get-togethers</h3><p>Warm tables for every generation.</p></article>
-        <article><Photo src="food-momos.webp" alt="A freshly prepared Brar dish"/><h3>Birthday celebrations</h3><p>Celebrate with family and friends.</p></article>
+        <article><Photo src="interior-02.webp" alt="Restaurant seating for celebrations"/><h3>Birthday celebrations</h3><p>Celebrate with family and friends.</p></article>
         <article><Photo src="interior-03.webp" alt="Brar restaurant interior for group dining"/><h3>Kitty parties</h3><p>Easy, sociable gatherings with friends.</p></article>
       </div>
       <Link href="/contact" className="text-link">Plan your visit <ArrowUpRight size={17}/></Link>
