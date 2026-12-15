@@ -140,15 +140,15 @@ const pages: Page[] = [
 // can replace them in one place once the archive images have been copied into /public.
 function PhotoPanel({ kind }: { kind: string }) {
   const images: Record<string, string> = {
-    food: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1500&q=85",
-    interior: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85",
-    service: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=85",
-    catering: "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=85",
+    food: "/images/food-rice.webp",
+    interior: "/images/interior-01.webp",
+    service: "/images/interior-04.webp",
+    catering: "/images/interior-03.webp",
     "food-detail": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
     buffet: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=85",
-    restaurant: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85",
-    dish: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1200&q=85",
-    dining: "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=85"
+    restaurant: "/images/interior-03.webp",
+    dish: "/images/food-starter.webp",
+    dining: "/images/interior-02.webp"
   };
   return <div className="about-photo" role="img" aria-label="Restaurant and food photography" style={{ backgroundImage: `url("${images[kind] || images.food}")` }} />;
 }
