@@ -769,3 +769,275 @@ p { color: inherit; }
   background-repeat: no-repeat;
 }
 img { height: auto; }
+
+
+/* About Us — rebuild the 15-page story to follow the supplied PDF composition. */
+.about-story { background: var(--ivory); }
+.about-story .about-slide {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: calc(100svh - 82px);
+  height: auto;
+  overflow: hidden;
+  align-items: stretch;
+}
+.about-story .about-slide.has-visual {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.about-story .about-slide.has-visual .about-photo {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  background-size: cover;
+  background-position: center;
+  transform: none !important;
+}
+.about-story .about-slide.has-visual .about-copy-panel,
+.about-story .about-slide.has-visual .about-wide-copy,
+.about-story .about-slide.has-visual .about-cover-copy {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: center;
+  width: 100%;
+  min-width: 0;
+  padding: clamp(48px, 6vw, 92px);
+}
+.about-story .about-slide.has-visual .about-page-topline {
+  position: absolute;
+  z-index: 2;
+  top: 26px;
+  left: clamp(28px, 5vw, 76px);
+  right: clamp(28px, 5vw, 76px);
+}
+.about-story .about-slide.has-visual .about-page-number {
+  z-index: 3;
+  bottom: 22px;
+  right: 24px;
+}
+.about-story .about-slide.page-04 .about-photo,
+.about-story .about-slide.page-07 .about-photo,
+.about-story .about-slide.page-10 .about-photo,
+.about-story .about-slide.page-12 .about-photo {
+  grid-column: 1;
+}
+.about-story .about-slide.page-04 .about-copy-panel,
+.about-story .about-slide.page-07 .about-copy-panel,
+.about-story .about-slide.page-10 .about-copy-panel,
+.about-story .about-slide.page-12 .about-copy-panel {
+  grid-column: 2;
+}
+.about-story .about-slide.page-01 .about-cover-copy {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:clamp(22px,4vh,42px);
+  min-height:100%;
+}
+.about-story .about-slide.page-01 .about-cover-copy h2 {
+  font-size:clamp(34px,4vw,58px);
+  line-height:1.05;
+  margin:0 0 8px;
+}
+.about-story .about-slide.page-01 .about-cover-copy p,
+.about-story .about-slide.page-05 .about-copy-panel>p,
+.about-story .about-slide.page-08 .about-copy-panel>p {
+  max-width:520px;
+  font-size:clamp(15px,1.2vw,18px);
+  line-height:1.8;
+}
+.about-story .about-slide.page-03 .about-wide-copy,
+.about-story .about-slide.page-06 .about-wide-copy,
+.about-story .about-slide.page-09 .about-wide-copy,
+.about-story .about-slide.page-11 .about-wide-copy,
+.about-story .about-slide.page-14 .about-wide-copy,
+.about-story .about-slide.page-15 .about-copy-panel {
+  width:min(1440px,100%);
+  justify-self:center;
+  align-self:center;
+  padding:clamp(46px,7vw,100px);
+}
+.about-story .about-slide.page-03 .about-column-grid.three,
+.about-story .about-slide.page-06 .about-column-grid.three,
+.about-story .about-slide.page-14 .about-column-grid.three {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(20px,3vw,46px);
+}
+.about-story .about-slide.page-04 .about-column-grid.two,
+.about-story .about-slide.page-11 .about-column-grid.two {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:34px 28px;
+}
+.about-story .about-slide.page-06 .soft-card {
+  min-height:190px;
+  background:#EFE3D0;
+  padding:26px;
+}
+.about-story .about-slide.page-06 .about-stat {
+  display:grid;
+  grid-template-columns:auto minmax(140px, .8fr) 1.4fr;
+  align-items:center;
+  gap:22px;
+  margin-top:34px;
+  padding:24px 30px;
+  background:#651D2C;
+  color:#F5EDDF;
+}
+.about-story .about-slide.page-06 .about-stat strong {
+  font:clamp(42px,5vw,68px) Georgia,serif;
+  color:#B99A69;
+}
+.about-story .about-slide.page-07 .cuisine-list {
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  border-top:1px solid #B99A69;
+  margin:28px 0 20px;
+}
+.about-story .about-slide.page-07 .cuisine-list span {
+  padding:13px 0;
+  border-bottom:1px solid #B99A69;
+  font:clamp(20px,2vw,27px) Georgia,serif;
+  color:#651D2C;
+}
+.about-story .about-slide.page-08 .about-copy-panel ul {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+  padding-left:20px;
+  margin-top:26px;
+}
+.about-story .about-slide.page-09 .about-column-grid.four {
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:22px;
+  margin-top:clamp(48px,8vh,100px);
+}
+.about-story .about-slide.page-09 .about-column-grid article {
+  border-top:1px solid #B99A69;
+  padding-top:18px;
+}
+.about-story .about-slide.page-09 .about-banner {
+  margin-top:clamp(48px,8vh,100px);
+  padding:26px;
+  text-align:center;
+  background:#651D2C;
+  color:#F5EDDF;
+}
+.about-story .about-slide.page-10 .about-rule {
+  border-top:1px solid #B99A69;
+  margin-top:42px;
+  padding-top:22px;
+}
+.about-story .about-slide.page-12 .dish-list {
+  display:grid;
+  gap:12px;
+  margin-top:26px;
+  padding-left:20px;
+}
+.about-story .about-slide.page-13 .about-column-grid.two {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:30px 24px;
+}
+.about-story .about-slide.page-13 .about-column-grid article {
+  border-top:1px solid #B99A69;
+  padding-top:14px;
+}
+.about-story .about-slide.page-15 .about-column-grid.three {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:28px;
+}
+.about-story .about-slide.page-15 .about-column-grid article {
+  border-top:1px solid #B99A69;
+  padding-top:18px;
+}
+.about-story h2 {
+  color:#651D2C;
+  font:clamp(36px,4.3vw,62px)/1.08 Georgia,serif;
+  letter-spacing:-.025em;
+}
+.about-story .wine-slide h2,
+.about-story .wine-slide h3,
+.about-story .wine-slide .about-cover-copy h2 { color:#FFF6EC; }
+.about-story p,
+.about-story li { color:#594239; line-height:1.75; }
+.about-story .wine-slide p,
+.about-story .wine-slide li { color:#F5E9DC; }
+.about-story .about-column-grid h3 { color:#651D2C; font:clamp(19px,1.8vw,25px)/1.2 Georgia,serif; }
+.about-story .wine-slide .about-column-grid h3 { color:#FFF6EC; }
+.about-story .about-page-topline { color:#A88A5E; letter-spacing:.16em; }
+.about-story .wine-slide .about-page-topline { color:#D8B987; }
+.about-story .about-page-number { color:#B99A69; }
+.about-story .about-photo { background-repeat:no-repeat; background-position:center; }
+.about-story .about-slide.page-01 .about-photo,
+.about-story .about-slide.page-02 .about-photo,
+.about-story .about-slide.page-05 .about-photo,
+.about-story .about-slide.page-08 .about-photo,
+.about-story .about-slide.page-13 .about-photo {
+  background-size:cover;
+}
+@media(max-width:800px) {
+  .about-story .about-slide,
+  .about-story .about-slide.has-visual {
+    display:flex;
+    flex-direction:column;
+    min-height:0;
+    height:auto;
+    overflow:visible;
+  }
+  .about-story .about-slide.has-visual .about-photo {
+    order:0;
+    width:100%;
+    height:clamp(240px,64vw,390px);
+    min-height:240px;
+    flex:none;
+    background-size:cover;
+  }
+  .about-story .about-slide.has-visual .about-copy-panel,
+  .about-story .about-slide.has-visual .about-wide-copy,
+  .about-story .about-slide.has-visual .about-cover-copy {
+    order:1;
+    width:100%;
+    padding:42px 25px 52px;
+  }
+  .about-story .about-slide.has-visual .about-page-topline {
+    top:14px;
+    left:20px;
+    right:20px;
+  }
+  .about-story .about-slide.page-04 .about-photo,
+  .about-story .about-slide.page-07 .about-photo,
+  .about-story .about-slide.page-10 .about-photo,
+  .about-story .about-slide.page-12 .about-photo { order:0; }
+  .about-story .about-slide.page-04 .about-copy-panel,
+  .about-story .about-slide.page-07 .about-copy-panel,
+  .about-story .about-slide.page-10 .about-copy-panel,
+  .about-story .about-slide.page-12 .about-copy-panel { order:1; }
+  .about-story .about-slide.page-03 .about-wide-copy,
+  .about-story .about-slide.page-06 .about-wide-copy,
+  .about-story .about-slide.page-09 .about-wide-copy,
+  .about-story .about-slide.page-11 .about-wide-copy,
+  .about-story .about-slide.page-14 .about-wide-copy,
+  .about-story .about-slide.page-15 .about-copy-panel {
+    padding:44px 25px 52px;
+  }
+  .about-story .about-slide.page-03 .about-column-grid.three,
+  .about-story .about-slide.page-06 .about-column-grid.three,
+  .about-story .about-slide.page-14 .about-column-grid.three,
+  .about-story .about-slide.page-09 .about-column-grid.four {
+    grid-template-columns:1fr;
+  }
+  .about-story .about-slide.page-04 .about-column-grid.two,
+  .about-story .about-slide.page-11 .about-column-grid.two,
+  .about-story .about-slide.page-13 .about-column-grid.two,
+  .about-story .about-slide.page-15 .about-column-grid.three {
+    grid-template-columns:1fr;
+  }
+  .about-story .about-slide.page-06 .about-stat {
+    grid-template-columns:auto 1fr;
+  }
+  .about-story .about-slide.page-06 .about-stat p { grid-column:1 / -1; }
+  .about-story .about-slide.page-09 .about-column-grid.four { gap:18px; margin-top:32px; }
+  .about-story .about-slide.page-09 .about-banner { margin-top:34px; }
+}
