@@ -314,3 +314,20 @@ body:has(.about-pdf-scroll) .site-footer { display:none; }
   .hero-description { font-size:15px; }
   .experience-options p { font-size:13px; }
 }
+
+
+/* Featured food portrait: keep the full dish centred and never rotate or crop it. */
+.experience-image {
+  background-image: url("/brar-buffet-dhaba/images/food-starter-portrait.webp");
+  background-color: #4A1420;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+@media(max-width:800px) {
+  .experience-image {
+    background-size: contain;
+    background-position: center center;
+    min-height: min(125vw, 680px);
+  }
+}
