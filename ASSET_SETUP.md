@@ -1,19 +1,14 @@
-# Add the Brar website photo bundle
+# GitHub Pages deployment
 
-1. Download the optimized photo bundle shared in the project chat: `brar-website-assets.zip`.
-2. Open the GitHub repository: https://github.com/aknovadigital/brar-buffet-dhaba
-3. Select **Add file → Upload files**.
-4. Upload the ZIP file to the repository root. Keep the exact name `brar-website-assets.zip`.
-5. Commit the upload to `main`.
+The repository is configured for Next.js static export.
 
-The repository's `postinstall` script extracts the bundled `public/images` directory during install/build. The pages already reference those local image paths.
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Save the setting.
+4. Pushes to `main` automatically build and deploy the `out/` folder.
+5. The project site URL is https://aknovadigital.github.io/brar-buffet-dhaba/.
 
-Included images:
-- `interior-01.webp` — main interior / hero
-- `interior-02.webp` — mural and seating
-- `interior-03.webp` — dining-area photography
-- `interior-04.webp` — interior detail
-- `food-rice.webp`, `food-momos.webp`, `food-starter.webp` — food highlights
-- `exterior.webp` — storefront
+The repository is public, as required for GitHub Pages on the current free plan.
 
-The original full-resolution archive remains the source of truth.
+## Asset paths
+The repository name is the GitHub Pages URL prefix. The Next.js `basePath` and local photo paths include `/brar-buffet-dhaba` for this project site. If a custom domain is connected later, remove that prefix from `next.config.mjs` and the explicit local asset paths.
