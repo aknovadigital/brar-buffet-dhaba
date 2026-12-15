@@ -233,3 +233,42 @@ h1 em,h2 em { color:var(--gold); font-weight:400; }
   .whatsapp-fab { right:14px; bottom:14px; padding:12px; }
   .whatsapp-fab span { display:none; }
 }
+
+
+/* The About Us presentation uses the exact 15 page renders from the supplied PDF. */
+.about-pdf-scroll { background:var(--ivory); }
+.about-pdf-page {
+  height:calc(100svh - 82px);
+  min-height:560px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  padding:8px 18px;
+}
+.about-pdf-page-wine { background:#651D2C; }
+.about-pdf-page-ivory { background:#F5EDDF; }
+.about-pdf-page img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+  user-select:none;
+}
+body:has(.about-pdf-scroll) .site-footer { display:none; }
+
+@media(max-width:800px) {
+  .about-pdf-page {
+    height:auto;
+    min-height:0;
+    padding:0;
+  }
+  .about-pdf-page img {
+    width:100%;
+    height:auto;
+    max-height:none;
+    object-fit:contain;
+  }
+  body:has(.about-pdf-scroll) .site-header { position:sticky; }
+}
