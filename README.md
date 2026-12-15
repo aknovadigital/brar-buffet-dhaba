@@ -1,42 +1,46 @@
 # Brar Buffet & Dhaba
 
-Official website for Brar Buffet & Dhaba, Mohali.
+Website project for Brar Buffet & Dhaba, Mohali.
 
-## Project brief
+## Stack
+- Next.js App Router
+- React + TypeScript
+- Tailwind CSS
+- Vercel deployment target
 
-- Home: restaurant introduction, photography, dining experience and highlights.
-- About Us: faithful 15-page, full-screen scrolling reproduction of the supplied PDF, keeping page order, wording, imagery, colours and layouts.
-- Buffet & Pricing: buffet and à la carte pricing only; no full menu or dish catalogue.
-- Contact Us: both Mohali dine-in outlets, location/map details and WhatsApp contact.
+## Website
+- Home — restaurant introduction and dining highlights.
+- Our Story (/about) — 15 sequential viewport-sized sections following the supplied About Us PDF's page order and copy. Visitors scroll naturally from one full-screen page to the next.
+- Buffet & Pricing (/pricing) — buffet pricing and à la carte enquiry only; no full menu or dish catalogue.
+- Contact (/contact) — the two Mohali dine-in outlets, directions, phone links and WhatsApp enquiry.
 
 ## Brand direction
+- Deep burgundy #651D2C
+- Warm ivory #F5EDDF
+- Antique gold #B99A69
+- No black or charcoal.
+- Editorial typography, fine gold rules and responsive layouts.
 
-- Deep burgundy, warm ivory and antique gold, based on the supplied About Us PDF.
-- Do not use black or charcoal.
-- Premium editorial layout, authentic restaurant photography, responsive design.
-- Each About Us PDF page should occupy one full viewport-height screen and be revealed by normal scrolling (no forced scroll locking).
+## Source details
+The About Us PDF describes Brar's hospitality legacy, founded by Gurdarshan Singh Brar in 1997, as well as Brar Catering and Brar Buffet & Dhaba.
 
-## Verified restaurant details from the supplied About Us PDF
+**Sector 61 outlet**  
+SCF 108, Phase 7, Sector 61, Mohali, Punjab 160062. Near Axis Bank.  
++91 98765 12117
 
-**Sector 61 outlet**
-SCF 108, Phase 7, Sector 61, Mohali, Punjab 160062. Near Axis Bank.
-Phone: +91 98765 12117
+**Sector 60 outlet**  
+SCO 50–51, Ground & First Floor, Phase 3B2, Sector 60, Mohali, Punjab 160059. Near Axis Bank.  
++91 98146 02117
 
-**Sector 60 outlet**
-SCO 50–51, Ground & First Floor, Phase 3B2, Sector 60, Mohali, Punjab 160059. Near Axis Bank.
-Phone: +91 98146 02117
+Instagram advertises an unlimited vegetarian buffet at ₹378. Confirm the current price before publishing. À la carte prices have not been supplied, so the website uses an enquiry prompt rather than invented prices.
 
-## Pricing note
+## Image asset status
+The uploaded photo archive contains original restaurant interior, food and exterior photographs. The current page image URLs are temporary visual placeholders; replace them with the selected original files in public/images before launch. The official logo is also pending.
 
-Instagram advertises an unlimited vegetarian buffet at ₹378. Confirm the current price before publishing. À la carte prices are pending; do not invent prices.
+The About Us text and sequence have been transcribed into the 15 full-screen sections. Final pixel-level matching of the PDF's embedded photos and exact page artwork remains an asset-integration step.
 
-## Assets pending
-
-- Official logo.
-- Final buffet and à la carte prices.
-- Any confirmed hours / WhatsApp number if different from the outlet phone numbers.
-- The supplied photo archive and About Us PDF must be added to the project assets through the local development workflow; do not hotlink private uploads.
-
-## Development
-
-Planned stack: Next.js, React, TypeScript and Tailwind CSS. Hosting target: Vercel.
+## Run locally
+```bash
+npm install
+npm run dev
+```
