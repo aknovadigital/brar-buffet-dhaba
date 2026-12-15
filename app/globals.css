@@ -1424,3 +1424,13 @@ img { height: auto; }
 .about-page .about-locations .about-location-grid a { font-family:Georgia,serif; font-weight:600; text-decoration:none; margin:5px 0 0; }
 .about-page .about-locations .about-location-grid a:hover { text-decoration:underline; }
 @media(max-width:800px){.about-page .about-locations .about-location-grid article { min-height:0; padding:25px; }.about-page .about-locations .about-location-grid p { margin-bottom:20px; }}
+
+/* Approved numbered photography and text-only layouts. */
+.about-page .about-text-only { display:block; min-height:0; }
+.about-page .about-text-only .about-copy { width:100%; max-width:none; padding:clamp(36px,6vw,96px) 8vw; }
+.about-page .about-text-only .about-principles.two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px; }
+.about-page .about-beyond-photo { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(24px,4vw,64px); align-items:center; }
+.about-page .about-beyond-photo .about-cards-three { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.about-page .about-beyond-photo .about-photo { position:relative; width:100%; min-height:0; aspect-ratio:3/4; }
+.about-page .about-photo img { object-fit:cover; }
+@media(max-width:800px){.about-page .about-beyond-photo,.about-page .about-text-only .about-principles.two {grid-template-columns:1fr;} .about-page .about-beyond-photo .about-photo {max-height:520px;} }
