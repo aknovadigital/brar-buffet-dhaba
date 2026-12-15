@@ -1,27 +1,26 @@
 # Brar Buffet & Dhaba
 
-Website project for Brar Buffet & Dhaba, Mohali.
+A static, responsive restaurant website for Brar Buffet & Dhaba, Mohali.
 
-## Stack
-- Next.js App Router
-- React + TypeScript
-- Tailwind CSS
-- Vercel deployment target
+## Hosting
+- Source: GitHub
+- Hosting: GitHub Pages
+- Framework: Next.js static export
+- Public URL: https://aknovadigital.github.io/brar-buffet-dhaba/
 
-## Website
+## Pages
 - Home — restaurant introduction and dining highlights.
-- Our Story (/about) — 15 sequential viewport-sized sections following the supplied About Us PDF's page order and copy. Visitors scroll naturally from one full-screen page to the next.
-- Buffet & Pricing (/pricing) — buffet pricing and à la carte enquiry only; no full menu or dish catalogue.
-- Contact (/contact) — the two Mohali dine-in outlets, directions, phone links and WhatsApp enquiry.
+- Our Story (/about) — 15 sequential, full-screen HTML/CSS sections based on the supplied About Us PDF. The PDF pages are recreated as web layouts, not displayed as screenshots.
+- Buffet & Pricing (/pricing) — ₹378 unlimited vegetarian buffet and à la carte enquiry. No à la carte price is displayed.
+- Contact (/contact) — two Mohali outlets, phone links, map directions and WhatsApp enquiry.
 
 ## Brand direction
 - Deep burgundy #651D2C
 - Warm ivory #F5EDDF
 - Antique gold #B99A69
 - No black or charcoal.
-- Editorial typography, fine gold rules and responsive layouts.
 
-## Verified source details
+## Source details
 Brar's hospitality story is founded by Gurdarshan Singh Brar in 1997, and includes Brar Catering and Brar Buffet & Dhaba.
 
 **Sector 61 outlet**  
@@ -32,15 +31,14 @@ SCF 108, Phase 7, Sector 61, Mohali, Punjab 160062. Near Axis Bank.
 SCO 50–51, Ground & First Floor, Phase 3B2, Sector 60, Mohali, Punjab 160059. Near Axis Bank.  
 +91 98146 02117
 
-Instagram advertises an unlimited vegetarian buffet at ₹378. Confirm the current price before publishing. À la carte prices have not been supplied, so the website uses an enquiry prompt rather than invented prices.
+## Images
+Original restaurant and food images are extracted from `brar-website-assets.zip` into `public/images` during install. The logo should be available at `public/images/brar-logo.webp`.
 
-## Photo assets
-The selected original archive photos are optimized in the downloadable `brar-website-assets.zip` bundle. Add that ZIP to the repository root; the postinstall script extracts the included `public/images` files automatically. See ASSET_SETUP.md.
-
-Upload the enhanced original logo as `public/images/brar-logo.webp` so the header can display it. The artwork itself is unchanged; the supplied image has been cropped and enlarged with restrained sharpening.
-
-## Run locally
+## Local development
 ```bash
 npm install
 npm run dev
 ```
+
+## Deployment
+GitHub Actions builds the static export into `out/` and publishes it to GitHub Pages. The repository must have **Settings → Pages → Build and deployment → Source: GitHub Actions** selected.
