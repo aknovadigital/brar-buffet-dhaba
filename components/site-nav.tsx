@@ -6,8 +6,7 @@ import { Menu, X } from "lucide-react";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/about", label: "Our Story" },
-  { href: "/pricing", label: "Buffet & Pricing" }
+  { href: "/about", label: "Our Story" }
 ];
 
 export default function SiteNav() {
