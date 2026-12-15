@@ -619,3 +619,153 @@ button,a { -webkit-tap-highlight-color:transparent; }
   }
   .about-progress { display:none; }
 }
+
+
+/* Final visual correction pass: readable copy, stable zoom behaviour and clear photography. */
+:root {
+  --body-on-wine: #FFF6EC;
+  --body-on-ivory: #4B332D;
+}
+body { color: #4B332D; }
+p { color: inherit; }
+.wine-slide,
+.wine-slide .about-copy-panel,
+.wine-slide .about-wide-copy { color: #FFF6EC; }
+.wine-slide p,
+.wine-slide .about-column-grid p,
+.wine-slide .connect-panel p,
+.wine-slide .about-copy-panel > p,
+.wine-slide .about-copy-panel li { color: #F5E9DC !important; }
+.ivory-slide,
+.ivory-slide .about-copy-panel,
+.ivory-slide .about-wide-copy { color: #4B332D; }
+.ivory-slide p,
+.ivory-slide .about-column-grid p,
+.ivory-slide .about-copy-panel > p,
+.ivory-slide .about-copy-panel li { color: #594239 !important; }
+.about-column-grid h3,
+.about-copy-panel h2,
+.about-wide-copy h2 { color: inherit; }
+.about-page-topline,
+.about-page-number,
+.about-progress { color: #E0C493; }
+
+/* The photo remains an actual half-page visual, with text and image scaling together. */
+@media (min-width: 801px) {
+  .about-slide.has-visual {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    height: auto;
+    min-height: max(680px, calc(100svh - 82px));
+    overflow: clip;
+  }
+  .about-slide.has-visual .about-photo {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: stretch;
+    width: 100%;
+    min-height: 100%;
+    height: auto;
+    background-position: center center;
+    background-size: cover;
+    transform: none !important;
+  }
+  .about-slide.has-visual .about-copy-panel,
+  .about-slide.has-visual .about-wide-copy {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+    min-width: 0;
+    width: 100%;
+    padding: clamp(42px, 5vw, 82px);
+  }
+  .about-slide.has-visual .connect-panel { grid-column: 1; }
+}
+@media (max-width: 800px) {
+  .about-slide.has-visual {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+  .about-slide.has-visual .about-photo {
+    order: 0;
+    width: 100%;
+    height: clamp(280px, 58vw, 440px);
+    min-height: 280px;
+    flex: none;
+    background-position: center center;
+    transform: none !important;
+  }
+  .about-slide.has-visual .about-copy-panel,
+  .about-slide.has-visual .about-wide-copy,
+  .about-slide.has-visual .connect-panel {
+    order: 1;
+    width: 100%;
+    padding: 38px 26px 48px;
+  }
+  .about-slide.has-visual .about-column-grid p,
+  .about-slide.has-visual .about-copy-panel > p { font-size: 15px; line-height: 1.7; }
+}
+
+/* Keep the restaurant recognisable: reduce heavy burgundy overlays on photography. */
+.home-hero {
+  background-image:
+    linear-gradient(90deg, rgba(55,15,25,.70) 0%, rgba(70,20,32,.48) 48%, rgba(55,15,25,.12) 100%),
+    url("/brar-buffet-dhaba/images/interior-01.webp");
+  background-position: center center;
+  background-size: cover;
+}
+.experience-section {
+  background-image:
+    linear-gradient(90deg, rgba(67,18,31,.78) 0%, rgba(67,18,31,.58) 54%, rgba(67,18,31,.18) 100%),
+    url("/brar-buffet-dhaba/images/food-starter.webp");
+  background-position: center center;
+  background-size: cover;
+}
+.hero-copy h1,
+.experience-copy h2 { color: #FFF8EF; }
+.hero-description,
+.experience-options p { color: #FFF4E8; }
+.eyebrow-light { color: #E1C18C; }
+
+/* WhatsApp action stays readable and recognisable at every viewport size. */
+.whatsapp-fab {
+  min-height: 54px;
+  min-width: 174px;
+  justify-content: center;
+  gap: 11px;
+  padding: 14px 19px;
+  border-radius: 2px;
+  color: #FFFFFF !important;
+  background: #168653;
+  border: 1px solid #D8F1E3;
+  box-shadow: 0 8px 26px rgba(25, 20, 18, .28);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .01em;
+}
+.whatsapp-fab svg { width: 23px; height: 23px; flex: none; }
+.whatsapp-fab span { display: inline !important; color: #FFFFFF !important; }
+.whatsapp-fab:hover { background: #106D43; }
+@media (max-width: 800px) {
+  .whatsapp-fab {
+    right: 14px;
+    bottom: 14px;
+    min-width: 158px;
+    min-height: 50px;
+    padding: 12px 15px;
+  }
+  .whatsapp-fab span { display: inline !important; }
+}
+
+/* Avoid layout jumps when browser zoom changes the available CSS viewport. */
+.home-hero,
+.hero-copy,
+.experience-section,
+.about-slide,
+.about-slide.has-visual .about-photo {
+  background-repeat: no-repeat;
+}
+img { height: auto; }
