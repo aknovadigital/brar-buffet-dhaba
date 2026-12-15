@@ -1,6 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 
 const imageBase = "/brar-buffet-dhaba/images";
 
@@ -135,13 +133,6 @@ export default function AboutPage() {
       </div>
     </section>
 
-    <section className="about-outro">
-      <div><Eyebrow>CONNECT</Eyebrow><h2>Connect with Brar</h2></div>
-      <div className="about-connect-grid">
-        <article><span>BRAR CATERING</span><p>SCF-22, Phase 5, Sector 59, Mohali, Punjab 160059</p><a href="tel:+919814602117">+91 98146 02117</a> / <a href="tel:+919815611117">+91 98156 11117</a></article>
-        <article><span>BRAR BUFFET &amp; DHABA</span><p>SCF 108, Phase 7, Sector 61, Mohali, Punjab 160062</p><a href="tel:+919876512117">+91 98765 12117</a><p>SCO 50–51, Ground &amp; First Floor, Phase 3B2, Sector 60, Mohali, Punjab 160059</p><a href="tel:+919814602117">+91 98146 02117</a></article>
-      </div>
-      <Link href="/contact" className="button button-gold">Contact Brar <ArrowUpRight size={17}/></Link>
-    </section>
+
   </main>;
 }
