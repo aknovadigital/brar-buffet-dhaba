@@ -9,7 +9,7 @@ function Photo({ src, alt, position = "center" }: { src: string; alt: string; po
 }
 function Eyebrow({children}:{children:React.ReactNode}) { return <p className="eyebrow">{children}</p>; }
 function Split({id,eyebrow,title,children,src,alt,reverse=false,tone="ivory"}:{
-  id:string; eyebrow:string; title:React.ReactNode; children:React.ReactNode; src:string; alt:string; reverse?:boolean; tone?:"ivory"|"wine"
+  id?:string; eyebrow:string; title:React.ReactNode; children:React.ReactNode; src:string; alt:string; reverse?:boolean; tone?:"ivory"|"wine"
 }) {
   return <section id={id} className={`about-split about-${tone} ${reverse?"about-reverse":""}`}>
     <div className="about-copy"><Eyebrow>{eyebrow}</Eyebrow><h2>{title}</h2>{children}</div>
