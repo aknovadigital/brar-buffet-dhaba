@@ -110,7 +110,7 @@ export default function AboutPage() {
       <Photo src={`${imageBase}/food-dal.webp`} alt="Freshly served vegetarian dal from Brar"/>
     </section>
 
-    <Split eyebrow="SIGNATURE DISHES" title={<>Punjabi favourites</>} src={`${imageBase}/food-rice.webp`} alt="A freshly prepared rice dish from Brar">
+    <Split eyebrow="SIGNATURE DISHES" title={<>Punjabi favourites</>} src={`${imageBase}/pdf-buffet-spread.webp`} alt="Brar brochure buffet spread">
       <ul className="about-dish-list"><li>Dal Makhani</li><li>Paneer Tikka Butter Masala</li><li>Kadhai Paneer</li><li>Sarson Ka Saag</li><li>Stuffed Tandoori Paranthas: Aloo, Gobhi and Paneer</li><li>Hot Gulab Jamun</li></ul>
     </Split>
 
@@ -141,7 +141,6 @@ export default function AboutPage() {
         <article><span>BRAR CATERING</span><p>SCF-22, Phase 5, Sector 59, Mohali, Punjab 160059</p><a href="tel:+919814602117">+91 98146 02117</a> / <a href="tel:+919815611117">+91 98156 11117</a></article>
         <article><span>BRAR BUFFET &amp; DHABA</span><p>SCF 108, Phase 7, Sector 61, Mohali, Punjab 160062</p><a href="tel:+919876512117">+91 98765 12117</a><p>SCO 50–51, Ground &amp; First Floor, Phase 3B2, Sector 60, Mohali, Punjab 160059</p><a href="tel:+919814602117">+91 98146 02117</a></article>
       </div>
-      <blockquote>Good food brings people together.</blockquote>
       <Link href="/contact" className="button button-gold">Contact Brar <ArrowUpRight size={17}/></Link>
     </section>
   </main>;
