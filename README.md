@@ -21,8 +21,8 @@ Website project for Brar Buffet & Dhaba, Mohali.
 - No black or charcoal.
 - Editorial typography, fine gold rules and responsive layouts.
 
-## Source details
-The About Us PDF describes Brar's hospitality legacy, founded by Gurdarshan Singh Brar in 1997, as well as Brar Catering and Brar Buffet & Dhaba.
+## Verified source details
+Brar's hospitality story is founded by Gurdarshan Singh Brar in 1997, and includes Brar Catering and Brar Buffet & Dhaba.
 
 **Sector 61 outlet**  
 SCF 108, Phase 7, Sector 61, Mohali, Punjab 160062. Near Axis Bank.  
@@ -34,10 +34,10 @@ SCO 50–51, Ground & First Floor, Phase 3B2, Sector 60, Mohali, Punjab 160059. 
 
 Instagram advertises an unlimited vegetarian buffet at ₹378. Confirm the current price before publishing. À la carte prices have not been supplied, so the website uses an enquiry prompt rather than invented prices.
 
-## Image asset status
-The uploaded photo archive contains original restaurant interior, food and exterior photographs. The current page image URLs are temporary visual placeholders; replace them with the selected original files in public/images before launch. The official logo is also pending.
+## Photo assets
+The selected original archive photos are optimized in the downloadable `brar-website-assets.zip` bundle. Add that ZIP to the repository root; the postinstall script extracts the included `public/images` files automatically. See ASSET_SETUP.md.
 
-The About Us text and sequence have been transcribed into the 15 full-screen sections. Final pixel-level matching of the PDF's embedded photos and exact page artwork remains an asset-integration step.
+The official logo is pending.
 
 ## Run locally
 ```bash
