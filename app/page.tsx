@@ -42,6 +42,6 @@ export default function HomePage() {
       <Link href="/contact" className="text-link">Plan your visit <ArrowUpRight size={16}/></Link>
     </section>
 
-    <section className="home-cta"><p className="eyebrow eyebrow-light">TWO OUTLETS · MOHALI</p><h2>We look forward<br/>to welcoming you.</h2><Link href="/contact" className="button button-gold">Find a Brar outlet <ArrowUpRight size={16}/></Link></section>
+    <section className="home-cta"><div className="home-cta-copy"><p className="eyebrow eyebrow-light">TWO OUTLETS · MOHALI</p><h2>We look forward<br/>to welcoming you.</h2></div><Link href="/contact" className="button button-gold">Find a Brar outlet <ArrowUpRight size={16}/></Link></section>
   </>;
 }
