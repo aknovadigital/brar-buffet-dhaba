@@ -59,7 +59,7 @@ h1 em,h2 em { color:var(--gold); font-weight:400; }
 .welcome-copy p:not(.lead) { color:#806C60; line-height:1.9; font-size:14px; margin-bottom:28px; }
 
 .experience-section { display:grid; grid-template-columns:40% 60%; min-height:760px; background:var(--burgundy); color:var(--ivory); }
-.experience-image { position:relative; background:url("/brar-buffet-dhaba/images/food-starter.webp") center 42%/cover; min-height:760px; }
+.experience-image { position:relative; background:none center 42%/cover; min-height:760px; }
 .image-caption { position:absolute; bottom:32px; left:35px; font-size:9px; letter-spacing:.22em; color:white; }
 .experience-copy { padding:85px 9vw 80px 7vw; }
 .experience-copy h2 { font-size:clamp(47px,5vw,70px); line-height:1; margin:18px 0 40px; }
@@ -296,7 +296,7 @@ body:has(.about-pdf-scroll) .site-footer { display:none; }
 .gallery-photo { position:absolute; inset:0; background-size:cover; background-position:center; transition:transform .5s ease; }
 .gallery-tile:hover .gallery-photo { transform:scale(1.04); }
 .gallery-interior-two { background-image:url("/brar-buffet-dhaba/images/interior-02.webp"); }
-.gallery-food-starter { background-image:url("/brar-buffet-dhaba/images/food-starter.webp"); }
+.gallery-food-starter { background-image:none; }
 .gallery-interior-three { background-image:url("/brar-buffet-dhaba/images/interior-03.webp"); }
 .gallery-interior-four { background-image:url("/brar-buffet-dhaba/images/interior-04.webp"); }
 .gallery-tile figcaption { position:absolute; left:20px; bottom:18px; color:white; font:18px Georgia,serif; text-shadow:0 2px 12px rgba(30,10,10,.7); }
@@ -318,7 +318,7 @@ body:has(.about-pdf-scroll) .site-footer { display:none; }
 
 /* Featured food portrait: keep the full dish centred and never rotate or crop it. */
 .experience-image {
-  background-image: url("/brar-buffet-dhaba/images/food-starter-portrait.webp");
+  background-image: none;
   background-color: #4A1420;
   background-size: contain;
   background-repeat: no-repeat;
@@ -369,7 +369,7 @@ body:has(.about-pdf-scroll) .site-footer { display:none; }
   min-height:620px;
   background:
     linear-gradient(90deg,rgba(67,18,31,.94),rgba(67,18,31,.78) 54%,rgba(67,18,31,.32)),
-    url("/brar-buffet-dhaba/images/food-starter.webp") center 48%/cover no-repeat;
+    none center 48%/cover no-repeat;
 }
 .experience-copy {
   width:min(1050px,100%);
@@ -1370,3 +1370,25 @@ img { height: auto; }
  .brar-gather-grid{grid-template-columns:1fr;gap:24px}
  .brar-gather-grid .home-photo{min-height:300px}
 }
+
+/* December editorial colour and contact refinement */
+.brar-hero{background:#651D2C;color:#FFF8EF}
+.brar-hero-copy h1,.brar-hero-copy .text-link{color:#FFF8EF}
+.brar-hero-copy h1 em,.brar-hero-kicker,.brar-hero-copy .eyebrow,.brar-hero-locations{color:#E2C18D}
+.brar-hero-description{color:#F5EDDF}
+.brar-hero-copy .button{background:#D2B27D;color:#42131C;border-color:#D2B27D}
+.brar-story-split{background:#F5EDDF}
+.brar-experience-split{background:#DCCAB0;color:#651D2C}
+.brar-experience-copy h2,.brar-experience-copy .eyebrow{color:#651D2C}
+.brar-experience-copy h2 em{color:#79542D}
+.brar-gather{background:#FFF8EF}
+.brar-visit-cta{display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left;gap:18px 48px;padding:64px 8vw;background:#651D2C}
+.brar-visit-cta .eyebrow{grid-column:1/-1;margin:0}
+.brar-visit-cta h2{margin:0}
+.brar-visit-cta .button{justify-self:start}
+.about-page .about-outro{display:grid;grid-template-columns:1fr auto;gap:24px 40px;align-items:center;padding:64px 8vw;min-height:0}
+.about-outro h2{margin:12px 0}
+.about-connect-grid{grid-column:1/-1;grid-row:2;margin:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.about-outro>.button{grid-column:2;grid-row:1;margin:0}
+.about-outro blockquote{display:none}
+@media(max-width:800px){.brar-visit-cta,.about-page .about-outro{grid-template-columns:1fr;padding:48px 26px}.about-connect-grid{grid-template-columns:1fr;grid-row:auto}.about-outro>.button{grid-column:1;grid-row:auto}.brar-hero-copy{min-height:0}}
