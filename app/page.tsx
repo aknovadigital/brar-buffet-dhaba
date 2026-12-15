@@ -35,6 +35,17 @@ export default function HomePage() {
       </div>
     </section>
 
+
+    <section className="photo-gallery section-pad">
+      <div className="gallery-heading"><div><p className="eyebrow">A TASTE OF BRAR</p><h2>Good food, <em>beautiful moments.</em></h2></div><p>From our dining spaces to the dishes we love serving, every visit is made to be enjoyed together.</p></div>
+      <div className="gallery-grid">
+        <figure className="gallery-tile gallery-tall"><div className="gallery-photo gallery-interior-two"/><figcaption>Warm spaces to gather</figcaption></figure>
+        <figure className="gallery-tile"><div className="gallery-photo gallery-food-starter"/><figcaption>Freshly served favourites</figcaption></figure>
+        <figure className="gallery-tile"><div className="gallery-photo gallery-interior-three"/><figcaption>Made for celebrations</figcaption></figure>
+        <figure className="gallery-tile gallery-wide"><div className="gallery-photo gallery-interior-four"/><figcaption>The Brar dining experience</figcaption></figure>
+      </div>
+    </section>
+
     <section className="gather-section section-pad">
       <div className="gather-heading"><p className="eyebrow">BEYOND THE EVERYDAY</p><h2>Make room for<br/><em>togetherness.</em></h2></div>
       <div className="gather-grid">
