@@ -5,7 +5,7 @@ import { ArrowUpRight, Utensils, Users, MessageCircle } from "lucide-react";
 const buffetMessage = encodeURIComponent("Hello, I would like to know more about the ₹378 unlimited buffet at Brar Buffet & Dhaba.");
 const alaCarteMessage = encodeURIComponent("Hello, I would like to know more about à la carte dining at Brar Buffet & Dhaba.");
 
-const base = "/brar-buffet-dhaba/images";
+const base = "/images";
 function Photo({src,alt,className=""}:{src:string;alt:string;className?:string}) {
   return <div className={`home-photo ${className}`}><Image unoptimized src={src.startsWith("https://") ? src : `${base}/${src}`} alt={alt} fill sizes="(max-width: 800px) 100vw, 52vw" /></div>;
 }
