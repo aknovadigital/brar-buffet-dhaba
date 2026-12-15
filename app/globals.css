@@ -331,3 +331,107 @@ body:has(.about-pdf-scroll) .site-footer { display:none; }
     min-height: min(125vw, 680px);
   }
 }
+
+
+/* Integrated editorial photography: imagery belongs to the page composition,
+   not a standalone gallery or detached photo column. */
+.home-hero {
+  display:block;
+  min-height:calc(100svh - 82px);
+  background:
+    linear-gradient(90deg,rgba(55,15,25,.91) 0%,rgba(70,20,32,.78) 43%,rgba(55,15,25,.2) 100%),
+    url("/brar-buffet-dhaba/images/interior-01.webp") center 48%/cover no-repeat;
+}
+.hero-copy {
+  width:min(760px,72%);
+  min-height:calc(100svh - 82px);
+  padding:clamp(70px,10vw,140px) 7vw 90px 10vw;
+}
+.hero-visual { display:none; }
+.scroll-cue { left:10vw; }
+.welcome-section { gap:8vw; }
+.welcome-copy { max-width:520px; }
+.welcome-inline-photo {
+  width:100%;
+  height:clamp(180px,23vw,290px);
+  margin-top:32px;
+  background:url("/brar-buffet-dhaba/images/interior-02.webp") center 55%/cover no-repeat;
+  position:relative;
+}
+.welcome-inline-photo:after {
+  content:"";
+  position:absolute;
+  inset:10px;
+  border:1px solid rgba(245,237,223,.7);
+}
+.experience-section {
+  display:block;
+  min-height:620px;
+  background:
+    linear-gradient(90deg,rgba(67,18,31,.94),rgba(67,18,31,.78) 54%,rgba(67,18,31,.32)),
+    url("/brar-buffet-dhaba/images/food-starter.webp") center 48%/cover no-repeat;
+}
+.experience-copy {
+  width:min(1050px,100%);
+  padding:clamp(85px,10vw,140px) 10vw;
+}
+.experience-copy h2 { font-size:clamp(52px,6vw,78px); }
+.experience-options { max-width:780px; }
+.gather-section { padding-top:clamp(75px,9vw,120px); }
+.gather-grid { gap:18px; }
+.gather-card {
+  min-height:350px;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:flex-end;
+  padding:25px;
+  border:0!important;
+  background:#4A1420;
+}
+.gather-photo {
+  position:absolute;
+  inset:0;
+  background-size:cover;
+  background-position:center;
+  transition:transform .55s ease;
+}
+.gather-card:hover .gather-photo { transform:scale(1.045); }
+.gather-birthday .gather-photo { background-image:url("/brar-buffet-dhaba/images/interior-03.webp"); }
+.gather-kitty .gather-photo { background-image:url("/brar-buffet-dhaba/images/interior-04.webp"); }
+.gather-family .gather-photo { background-image:url("/brar-buffet-dhaba/images/interior-02.webp"); }
+.gather-card:after {
+  content:"";
+  position:absolute;
+  inset:35% 0 0;
+  background:linear-gradient(transparent,rgba(35,13,19,.88));
+  pointer-events:none;
+}
+.gather-card-copy { position:relative; z-index:1; color:#fff; }
+.gather-card-copy svg { color:#D5B783; }
+.gather-card-copy h3 { color:#fff; font-size:25px; margin:14px 0 8px; }
+.gather-card-copy p { color:#F0E5D8; font-size:14px; margin:0; }
+.photo-gallery { display:none; }
+
+@media(max-width:800px) {
+  .home-hero {
+    min-height:calc(100svh - 70px);
+    background-position:58% center;
+  }
+  .hero-copy {
+    width:100%;
+    min-height:calc(100svh - 70px);
+    padding:75px 27px 45px;
+    background:linear-gradient(90deg,rgba(55,15,25,.65),rgba(55,15,25,.08));
+  }
+  .welcome-section { gap:28px; }
+  .welcome-inline-photo { height:230px; margin-top:25px; }
+  .experience-section {
+    min-height:0;
+    background-position:58% center;
+  }
+  .experience-copy { padding:75px 27px 80px; }
+  .experience-options { grid-template-columns:1fr 1fr; }
+  .gather-grid { grid-template-columns:1fr; gap:14px; }
+  .gather-card { min-height:300px; }
+}
