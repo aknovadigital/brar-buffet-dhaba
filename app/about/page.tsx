@@ -29,10 +29,10 @@ export default function AboutPage() {
         </div>
         <p className="about-region">Mohali · Chandigarh · Panchkula</p>
       </div>
-      <Photo src={`${imageBase}/food-starter.webp`} alt="Original Brar buffet food photograph"/>
+      <Photo src={`${imageBase}/pdf-buffet-spread.webp`} alt="Buffet spread photographed for the original Brar brochure"/>
     </section>
 
-    <Split id="story" eyebrow="OUR STORY" title={<>A hospitality legacy shaped<br/>by one founder</>} src={`${imageBase}/interior-01.webp`} alt="Brar restaurant interior">
+    <Split id="story" eyebrow="OUR STORY" title={<>A hospitality legacy shaped<br/>by one founder</>} src={`${imageBase}/interior-01.webp`} alt="Wide view of the Brar dining room">
       <p className="about-lead">Brar was founded by Gurdarshan Singh Brar, whose commitment to good food, thoughtful service and memorable experiences shapes both businesses today.</p>
       <p>Two distinct hospitality businesses, rooted in Mohali and serving the Tricity.</p>
     </Split>
@@ -55,7 +55,7 @@ export default function AboutPage() {
           <article><h3>Customisable menus, fair pricing</h3><p>Menus are shaped around your guests, with competitive, value-conscious pricing.</p></article>
         </div>
       </div>
-      <Photo src={`${imageBase}/food-starter-portrait.webp`} alt="A freshly prepared buffet dish from the original brochure"/>
+      <Photo src={`${imageBase}/food-momos.webp`} alt="Freshly prepared momos from Brar"/>
     </section>
 
     <Split id="catering" eyebrow="SECTION · CATERING" title={<>Brar Catering</>} src={`${imageBase}/interior-01.webp`} alt="Brar hospitality and service">
@@ -81,7 +81,7 @@ export default function AboutPage() {
       <div className="about-copy"><Eyebrow>EXPERIENCE</Eyebrow><h2>More than a buffet</h2><p className="about-lead">Interactive stations bring the kitchen to your guests.</p>
         <ul className="about-list"><li>Live pasta station</li><li>Sizzling wok station</li><li>Chaat station</li><li>Hot jalebi station</li><li>Mocktail bars</li><li>Food layout design</li><li>Optional DJs and jugglers</li></ul>
       </div>
-      <Photo src={`${imageBase}/food-starter.webp`} alt="Buffet station and food display"/>
+      <Photo src={`${imageBase}/pdf-buffet-spread.webp`} alt="The original Brar brochure buffet spread"/>
     </section>
 
     <section className="about-wide about-paper">
@@ -107,10 +107,10 @@ export default function AboutPage() {
           <article><h3>À la carte dining</h3><span>Order from the menu, your way</span><p>A traditional sit-down meal, choose what you like and enjoy it at your own pace.</p></article>
         </div>
       </div>
-      <Photo src={`${imageBase}/food-starter-portrait.webp`} alt="Freshly served vegetarian food"/>
+      <Photo src={`${imageBase}/food-dal.webp`} alt="Freshly served vegetarian dal from Brar"/>
     </section>
 
-    <Split eyebrow="SIGNATURE DISHES" title={<>Punjabi favourites</>} src={`${imageBase}/food-starter.webp`} alt="Punjabi buffet dishes">
+    <Split eyebrow="SIGNATURE DISHES" title={<>Punjabi favourites</>} src={`${imageBase}/food-rice.webp`} alt="A freshly prepared rice dish from Brar">
       <ul className="about-dish-list"><li>Dal Makhani</li><li>Paneer Tikka Butter Masala</li><li>Kadhai Paneer</li><li>Sarson Ka Saag</li><li>Stuffed Tandoori Paranthas: Aloo, Gobhi and Paneer</li><li>Hot Gulab Jamun</li></ul>
     </Split>
 
