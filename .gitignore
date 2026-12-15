@@ -6,3 +6,8 @@ out
 .env*
 !.env.example
 .vercel
+# Cloudflare OpenNext build output
+.open-next
+.wrangler
+.dev.vars*
+!.dev.vars.example
