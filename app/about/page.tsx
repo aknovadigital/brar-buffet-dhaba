@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const imageBase = "/brar-buffet-dhaba/images";
+const imageBase = "/images";
 
 function Photo({ src, alt, position = "center" }: { src: string; alt: string; position?: string }) {
   return <div className="about-photo"><Image src={src} alt={alt} fill sizes="(max-width: 800px) 100vw, 50vw" style={{objectPosition:position}} /></div>;
