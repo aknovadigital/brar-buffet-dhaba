@@ -1319,3 +1319,54 @@ img { height: auto; }
     bottom: 16px !important;
   }
 }
+
+
+/* Brar editorial redesign — solid colour fields, real restaurant photography, no gradients. */
+.brar-hero{min-height:calc(100svh - 82px);display:grid;grid-template-columns:46% 54%;background:#F5EDDF;color:#651D2C}
+.brar-hero-copy{padding:clamp(55px,7vw,105px) 5vw 45px 8vw;display:flex;flex-direction:column;align-items:flex-start}
+.brar-hero-kicker{margin:36px 0 16px;color:#8E7250;font:italic 18px Georgia,serif}
+.brar-hero-copy h1{font-size:clamp(48px,5.6vw,78px);line-height:1.02;margin:0 0 22px;color:#651D2C}
+.brar-hero-copy h1 em{color:#A98655}
+.brar-hero-description{max-width:420px;color:#705C50;font-size:15px;line-height:1.9}
+.brar-hero-image,.brar-story-image,.brar-experience-image,.brar-gather-grid .home-photo{position:relative;min-height:560px;overflow:hidden;background:#DCCAB0}
+.brar-hero-image{margin:18px 18px 18px 0;min-height:calc(100% - 36px)}
+.brar-hero-locations{margin-top:auto;padding-top:38px;color:#9A805A;font-size:9px;letter-spacing:.2em;display:flex;align-items:center;gap:12px}
+.brar-hero-locations span{width:4px;height:4px;border-radius:50%;background:#B99A69}
+.brar-story-split{display:grid;grid-template-columns:50% 50%;background:#E9DDCA;min-height:590px}
+.brar-story-copy{padding:clamp(55px,8vw,110px) 9vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.brar-story-copy h2,.brar-experience-copy h2,.brar-gather-heading h2{font-size:clamp(43px,5vw,68px);line-height:1.03;margin:18px 0 26px}
+.brar-story-copy h2{color:#651D2C}
+.brar-story-copy h2 em,.brar-gather-heading h2 em{color:#A98655}
+.brar-lead{font:24px/1.35 Georgia,serif;color:#651D2C;margin-bottom:10px}
+.brar-story-copy>p:not(.eyebrow):not(.brar-lead){max-width:470px;color:#756254;font-size:14px;line-height:1.9;margin-bottom:28px}
+.brar-experience-split{display:grid;grid-template-columns:50% 50%;background:#651D2C;color:#F5EDDF;min-height:650px}
+.brar-experience-copy{padding:clamp(55px,8vw,105px) 8vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.brar-experience-copy h2{color:#F5EDDF}
+.brar-experience-copy h2 em{color:#D2B27D}
+.brar-experience-image{min-height:650px}
+.brar-gather{padding:clamp(65px,8vw,110px) 8vw;background:#F8F1E6}
+.brar-gather-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:45px}
+.brar-gather-heading h2{color:#651D2C;margin-bottom:0}
+.brar-gather-heading>p{max-width:370px;color:#806C60;line-height:1.85;font-size:14px}
+.brar-gather-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:38px}
+.brar-gather-grid article{min-width:0}
+.brar-gather-grid .home-photo{min-height:300px}
+.brar-gather-grid h3{font:24px Georgia,serif;color:#651D2C;margin:20px 0 8px}
+.brar-gather-grid p{font-size:13px;color:#806C60;line-height:1.7}
+.brar-visit-cta{background:#3F101B;color:#F5EDDF;text-align:center;padding:95px 20px 105px}
+.brar-visit-cta h2{font:clamp(42px,5vw,66px)/1.06 Georgia,serif;margin:18px 0 30px}
+@media(max-width:800px){
+ .brar-hero{grid-template-columns:1fr;min-height:0}
+ .brar-hero-copy{padding:55px 26px 30px;min-height:510px}
+ .brar-hero-copy h1{font-size:clamp(46px,12vw,68px)}
+ .brar-hero-image{margin:0 12px 12px;min-height:380px}
+ .brar-story-split,.brar-experience-split{grid-template-columns:1fr}
+ .brar-story-image{min-height:350px}
+ .brar-story-copy,.brar-experience-copy{padding:60px 27px}
+ .brar-experience-image{min-height:420px}
+ .brar-gather{padding:65px 26px}
+ .brar-gather-heading{display:block}
+ .brar-gather-heading>p{margin-top:22px}
+ .brar-gather-grid{grid-template-columns:1fr;gap:24px}
+ .brar-gather-grid .home-photo{min-height:300px}
+}
