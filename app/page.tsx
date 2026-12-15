@@ -35,9 +35,9 @@ export default function HomePage() {
     <section className="gather-section section-pad">
       <div className="gather-heading"><p className="eyebrow">BEYOND THE EVERYDAY</p><h2>Make room for<br/><em>togetherness.</em></h2></div>
       <div className="gather-grid">
-        <article className="gather-card gather-birthday"><div className="gather-photo" role="img" aria-label="Brar restaurant celebration space"/></article>
-        <article className="gather-card gather-kitty"><div className="gather-photo" role="img" aria-label="Brar dining room"/></article>
-        <article className="gather-card gather-family"><div className="gather-photo" role="img" aria-label="Brar restaurant seating"/></article>
+        <article className="gather-card gather-birthday"><div className="gather-photo" role="img" aria-label="Brar restaurant celebration space"/><div className="gather-card-copy"><Users/><h3>Birthday parties</h3><p>Celebrate with family and friends.</p></div></article>
+        <article className="gather-card gather-kitty"><div className="gather-photo" role="img" aria-label="Brar dining room"/><div className="gather-card-copy"><Sparkles/><h3>Kitty parties</h3><p>Easy, sociable gatherings with friends.</p></div></article>
+        <article className="gather-card gather-family"><div className="gather-photo" role="img" aria-label="Brar restaurant seating"/><div className="gather-card-copy"><Utensils/><h3>Family get-togethers</h3><p>Warm tables for every generation.</p></div></article>
       </div>
       <Link href="/contact" className="text-link">Plan your visit <ArrowUpRight size={16}/></Link>
     </section>
