@@ -37,7 +37,7 @@ Instagram advertises an unlimited vegetarian buffet at ₹378. Confirm the curre
 ## Photo assets
 The selected original archive photos are optimized in the downloadable `brar-website-assets.zip` bundle. Add that ZIP to the repository root; the postinstall script extracts the included `public/images` files automatically. See ASSET_SETUP.md.
 
-The official logo is pending.
+Upload the enhanced original logo as `public/images/brar-logo.webp` so the header can display it. The artwork itself is unchanged; the supplied image has been cropped and enlarged with restrained sharpening.
 
 ## Run locally
 ```bash
