@@ -38,7 +38,7 @@ const pages: Page[] = [
     bullets: ["Two distinct hospitality businesses", "Rooted in Mohali and serving the Tricity"], layout: "split", visual: "interior"
   },
   {
-    number: "03", label: "OUR JOURNEY", title: "Since 1997, one kitchen at a time", layout: "timeline",
+    visual: "interior", number: "03", label: "OUR JOURNEY", title: "Since 1997, one kitchen at a time", layout: "timeline",
     columns: [
       ["1997", "Where it began", "Catering started at SCF-22, Phase 5, Mohali, founded by Gurdarshan Singh Brar."],
       ["Tricity", "Where we serve", "Serving Mohali, Chandigarh and Panchkula with catering for weddings, corporate gatherings and private parties."],
@@ -59,7 +59,7 @@ const pages: Page[] = [
     body: "Our full-service catering brand, founded by Gurdarshan Singh Brar in 1997 at SCF-22, Phase 5, Mohali.", layout: "brand", tone: "wine", visual: "catering"
   },
   {
-    number: "06", label: "CATERING", title: "Catering for every occasion", layout: "cards",
+    visual: "food-detail", number: "06", label: "CATERING", title: "Catering for every occasion", layout: "cards",
     cards: [
       ["Weddings", "Full wedding menus, styled food stations and service planned around the celebration."],
       ["Corporate gatherings", "Dependable catering for meetings, launches and corporate dinners, executed to schedule."],
@@ -80,7 +80,7 @@ const pages: Page[] = [
     layout: "brand", tone: "wine", visual: "buffet"
   },
   {
-    number: "09", label: "OUR APPROACH", title: "Planned with care, from first call to final plate", layout: "approach",
+    visual: "interior-02", number: "09", label: "OUR APPROACH", title: "Planned with care, from first call to final plate", layout: "approach",
     columns: [
       ["Plan ahead", "Pre-planned execution, with food layout and service mapped out before the event."],
       ["Prepare fresh", "Fresh preparation, with hygiene kept at the centre of every stage."],
@@ -95,7 +95,7 @@ const pages: Page[] = [
     extraTitle: "Two dine-in outlets in Mohali", extra: "Sector 61 and Sector 60", layout: "brand-light", visual: "restaurant"
   },
   {
-    number: "11", label: "DINING MODEL", title: "Two ways to enjoy", layout: "two-column",
+    visual: "food-rice", number: "11", label: "DINING MODEL", title: "Two ways to enjoy", layout: "two-column",
     columns: [
       ["Unlimited buffet", "Pure-vegetarian lunch and dinner", "Eat as much as you like from a wide, freshly served spread of pure-vegetarian dishes."],
       ["À la carte dining", "Order from the menu, your way", "A traditional sit-down meal, choose what you like and enjoy it at your own pace."]
@@ -117,7 +117,7 @@ const pages: Page[] = [
     ]
   },
   {
-    number: "14", label: "VISIT US", title: "Our locations", layout: "locations",
+    visual: "interior-03", number: "14", label: "VISIT US", title: "Our locations", layout: "locations",
     locations: [
       ["DINE-IN OUTLET · SECTOR 61", "Brar Buffet & Dhaba", "SCF 108, Phase 7, Sector 61, Mohali, Punjab 160062. Near Axis Bank.", "+91 98765 12117"],
       ["DINE-IN OUTLET · SECTOR 60", "Brar Buffet & Dhaba", "SCO 50–51, Ground & First Floor, Phase 3B2, Sector 60, Mohali, Punjab 160059. Near Axis Bank.", "+91 98146 02117"],
@@ -125,7 +125,7 @@ const pages: Page[] = [
     ]
   },
   {
-    number: "15", label: "CONNECT", title: "Connect with Brar", layout: "connect", tone: "wine",
+    visual: "interior-04", number: "15", label: "CONNECT", title: "Connect with Brar", layout: "connect", tone: "wine",
     groups: [
       ["BRAR CATERING", "SCF-22, Phase 5, Sector 59, Mohali, Punjab 160059", "+91 98146 02117 / +91 98156 11117"],
       ["BRAR BUFFET & DHABA", "SCF 108, Phase 7, Sector 61, Mohali, Punjab 160062", "+91 98765 12117"],
@@ -149,7 +149,7 @@ function PhotoPanel({ kind }: { kind: string }) {
     dish: "/images/food-momos.webp",
     dining: "/images/interior-03.webp"
   };
-  return <div className="about-photo" role="img" aria-label="Restaurant and food photography" style={{ backgroundImage: `url("/brar-buffet-dhaba${images[kind] || images.food}")` }} />;
+  return <div className={`about-photo about-photo-${kind}`} role="img" aria-label="Restaurant and food photography" style={{ backgroundImage: `url("/brar-buffet-dhaba${images[kind] || images.food}")` }} />;
 }
 
 function PageContent({ page }: { page: Page }) {
@@ -215,6 +215,6 @@ function PageContent({ page }: { page: Page }) {
 export default function AboutPage() {
   return <div className="about-story">
     <div className="about-progress"><span>OUR STORY</span><span>15 PAGES</span></div>
-    {pages.map(page => <section key={page.number} className={`about-slide ${page.layout} ${page.tone === "wine" ? "wine-slide" : "ivory-slide"}`}><PageContent page={page}/></section>)}
+    {pages.map(page => <section key={page.number} className={`about-slide ${page.layout} ${page.visual ? "has-visual" : ""} ${page.tone === "wine" ? "wine-slide" : "ivory-slide"}`}><PageContent page={page}/></section>)}
   </div>;
 }
