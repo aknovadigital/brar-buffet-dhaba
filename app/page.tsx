@@ -1,6 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Utensils, Users, PartyPopper } from "lucide-react";
+import { ArrowUpRight, Utensils, Users, MessageCircle } from "lucide-react";
+
+const buffetMessage = encodeURIComponent("Hello, I would like to know more about the ₹378 unlimited buffet at Brar Buffet & Dhaba.");
+const alaCarteMessage = encodeURIComponent("Hello, I would like to know more about à la carte dining at Brar Buffet & Dhaba.");
 
 const base = "/brar-buffet-dhaba/images";
 function Photo({src,alt,className=""}:{src:string;alt:string;className?:string}) {
@@ -16,7 +19,7 @@ export default function HomePage() {
         <h1>Serving Trust,<br/><em>Taste &amp; Tradition.</em></h1>
         <p className="brar-hero-description">A welcoming place for generous vegetarian food, relaxed family meals and celebrations worth sharing.</p>
         <div className="hero-actions">
-          <Link href="/pricing" className="button button-burgundy">Explore the buffet <ArrowUpRight size={17}/></Link>
+          <Link href="#buffet" className="button button-burgundy">Explore the buffet <ArrowUpRight size={17}/></Link>
           <Link href="/about" className="text-link">Discover our story</Link>
         </div>
         <p className="brar-hero-locations">MOHALI <span/> CHANDIGARH <span/> PANCHKULA</p>
@@ -43,9 +46,17 @@ export default function HomePage() {
           <article><Utensils/><div><h3>Pure-vegetarian buffet</h3><p>A generous spread of freshly served favourites for lunch and dinner.</p></div></article>
           <article><Users/><div><h3>À la carte dining</h3><p>Relax, choose your favourites and enjoy a traditional sit-down meal.</p></div></article>
         </div>
-        <Link href="/pricing" className="button button-gold">View buffet details <ArrowUpRight size={17}/></Link>
+        <Link href="#buffet" className="button button-gold">View buffet details <ArrowUpRight size={17}/></Link>
       </div>
       <Photo src="interior-01.webp" alt="Brar restaurant dining room" className="brar-experience-image"/>
+    </section>
+
+    <section id="buffet" className="home-buffet-pricing section-pad">
+      <p className="eyebrow">DINING AT BRAR</p><h2>Two ways to enjoy.</h2><p>Choose the dining experience that feels right for you.</p>
+      <div className="pricing-grid">
+      <article className="price-card featured"><p className="eyebrow eyebrow-light">PURE VEGETARIAN · LUNCH & DINNER</p><h2>Unlimited<br/>buffet</h2><div className="price-amount"><span>₹</span>378</div><p className="price-note">Enjoy an unlimited pure-vegetarian buffet.</p><a className="button button-gold" href={`https://wa.me/919876512117?text=${buffetMessage}`} target="_blank" rel="noreferrer">Ask about buffet <MessageCircle size={16}/></a></article>
+      <article className="price-card"><p className="eyebrow">DINE AT YOUR PACE</p><h2>À la carte<br/>dining</h2><p className="ala-carte-copy">A traditional sit-down meal. Choose what you like and enjoy it at your own pace.</p><p className="price-note">Contact our team for dining enquiries.</p><a className="button button-burgundy" href={`https://wa.me/919876512117?text=${alaCarteMessage}`} target="_blank" rel="noreferrer">Enquire on WhatsApp <ArrowUpRight size={16}/></a></article>
+    </div>
     </section>
 
     <section className="brar-gather">
