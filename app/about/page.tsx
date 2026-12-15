@@ -140,6 +140,10 @@ const pages: Page[] = [
 function PhotoPanel({ kind }: { kind: string }) {
   const images: Record<string, string> = {
     food: "/images/food-rice.webp",
+    "food-rice": "/images/food-rice.webp",
+    "interior-02": "/images/interior-02.webp",
+    "interior-03": "/images/interior-03.webp",
+    "interior-04": "/images/interior-04.webp",
     interior: "/images/interior-01.webp",
     service: "/images/interior-02.webp",
     catering: "/images/interior-03.webp",
