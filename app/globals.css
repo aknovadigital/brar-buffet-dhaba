@@ -1274,3 +1274,48 @@ img { height: auto; }
   .about-minimum { align-items:flex-start; flex-direction:column; gap:8px; }
   .about-outro { padding:55px 26px; }
 }
+
+
+/* Final correction: the Brar home and About pages use flat PDF-inspired colour blocks. */
+.home-hero,
+.home-story-block,
+.home-dining-block,
+.home-gather-section,
+.home-cta,
+.about-page,
+.about-page .about-cover,
+.about-page .about-split,
+.about-page .about-wide,
+.about-page .about-outro,
+.experience-section,
+.hero-visual {
+  background-image: none !important;
+}
+.home-hero { background-color: #F5EDDF !important; }
+.home-story-block,.home-gather-section { background-color: #EFE3D0 !important; }
+.home-dining-block { background-color: #FFF8EC !important; }
+.home-cta { background-color: #EFE3D0 !important; }
+.about-page { background-color: #F5EDDF !important; }
+.about-page .about-cover,.about-page .about-wine,.about-page .about-outro { background-color: #651D2C !important; }
+.about-page .about-paper { background-color: #EFE3D0 !important; }
+
+/* Compact floating WhatsApp action: circular icon only. */
+.whatsapp-fab {
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+}
+.whatsapp-fab svg { width: 19px; height: 19px; }
+@media (max-width: 800px) {
+  .whatsapp-fab {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    min-height: 42px !important;
+    right: 16px !important;
+    bottom: 16px !important;
+  }
+}
