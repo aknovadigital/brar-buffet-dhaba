@@ -58,13 +58,13 @@ export default function HomePage() {
         <article><Photo src="https://images.pexels.com/photos/7180895/pexels-photo-7180895.jpeg?w=1000" alt="Illustrative stock photo of a birthday celebration"/><h3>Birthday celebrations</h3><p>Celebrate with family and friends.</p></article>
         <article><Photo src="https://images.pexels.com/photos/16583022/pexels-photo-16583022.jpeg?w=1000" alt="Illustrative stock photo of women celebrating together"/><h3>Kitty parties</h3><p>Easy, sociable gatherings with friends.</p></article>
       </div>
-      <Link href="/contact" className="text-link">Plan your visit <ArrowUpRight size={17}/></Link>
+      <Link href="#outlets" className="text-link">Plan your visit <ArrowUpRight size={17}/></Link>
     </section>
 
     <section className="brar-visit-cta">
       <p className="eyebrow eyebrow-light">TWO OUTLETS · MOHALI</p>
       <h2>We look forward<br/>to welcoming you.</h2>
-      <Link href="/contact" className="button button-gold">Find a Brar outlet <ArrowUpRight size={17}/></Link>
+      <Link href="#outlets" className="button button-gold">Find a Brar outlet <ArrowUpRight size={17}/></Link>
     </section>
   </>;
 }
