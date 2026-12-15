@@ -1043,3 +1043,47 @@ img { height: auto; }
   .about-story .about-slide.page-09 .about-column-grid.four { gap:18px; margin-top:32px; }
   .about-story .about-slide.page-09 .about-banner { margin-top:34px; }
 }
+
+
+/* Responsive About page rebuild: individual photographs, never PDF-page screenshots. */
+.about-page { background:var(--ivory); }
+.about-intro,.about-detail { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); min-height:680px; }
+.about-intro { background:var(--burgundy); color:var(--ivory); }
+.about-intro-copy,.about-detail-copy { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(52px,7vw,112px); }
+.about-intro-copy h1 { color:#FFF6EC; font-size:clamp(48px,6vw,82px); line-height:1.02; margin:18px 0 24px; }
+.about-intro-copy h1 em { color:var(--gold); }
+.about-intro-copy>p:not(.eyebrow),.about-detail-copy>p:not(.eyebrow) { max-width:500px; font-size:16px; line-height:1.85; color:#F0E3D5; }
+.about-lead { font:26px/1.35 Georgia,serif!important; color:#FFF6EC!important; }
+.about-signoff { margin-top:28px; color:var(--gold)!important; font:italic 23px Georgia,serif!important; }
+.about-intro-photo,.about-detail-photo { position:relative; min-height:500px; overflow:hidden; background:#3D1720; }
+.about-intro-photo img,.about-detail-photo img { object-fit:cover; object-position:center; }
+.about-detail-ivory { background:var(--paper); }
+.about-detail-ivory .about-detail-copy>p:not(.eyebrow) { color:#594239; }
+.about-detail-copy h2 { max-width:560px; font-size:clamp(38px,4.7vw,64px); line-height:1.07; color:var(--burgundy); margin:18px 0 28px; }
+.about-detail-wine { background:var(--wine); color:var(--ivory); }
+.about-detail-wine .about-detail-copy h2 { color:#FFF6EC; }
+.about-detail-wine .about-detail-copy>p:not(.eyebrow) { color:#F2E7DA; }
+.about-detail-wine .about-signoff { color:var(--gold)!important; }
+.about-photo-wide img { object-position:center; }
+.about-photo-tall img { object-position:center 40%; }
+.about-outro { min-height:300px; padding:65px 8vw; display:flex; align-items:center; justify-content:space-between; gap:40px; background:var(--burgundy); color:var(--ivory); border-top:1px solid rgba(245,237,223,.2); }
+.about-outro h2 { color:#FFF6EC; font-size:clamp(38px,5vw,62px); line-height:1.05; margin:15px 0 0; }
+.about-outro .eyebrow { color:#D8B987; }
+.experience-section {
+  background-image:
+    linear-gradient(90deg,rgba(67,18,31,.84) 0%,rgba(67,18,31,.66) 46%,rgba(67,18,31,.20) 100%),
+    url("/brar-buffet-dhaba/images/interior-01.webp");
+  background-size:cover,cover;
+  background-position:center,center;
+  background-repeat:no-repeat;
+}
+@media(max-width:800px) {
+  .about-intro,.about-detail { grid-template-columns:minmax(0,1fr); min-height:0; }
+  .about-intro-photo,.about-detail-photo { min-height:0; height:clamp(260px,68vw,430px); }
+  .about-intro-photo { order:0; }
+  .about-intro-copy { order:1; padding:44px 26px 54px; }
+  .about-detail-copy { padding:44px 26px 52px; }
+  .about-detail-photo { order:0; }
+  .about-detail-copy { order:1; }
+  .about-outro { min-height:0; padding:55px 26px 75px; align-items:flex-start; flex-direction:column; }
+}
