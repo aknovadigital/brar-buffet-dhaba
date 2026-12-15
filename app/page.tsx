@@ -12,19 +12,16 @@ export default function HomePage() {
         <div className="hero-actions"><Link href="/pricing" className="button button-gold">Explore dining <ArrowUpRight size={16}/></Link><Link href="/about" className="text-link text-link-light">Discover our story</Link></div>
         <div className="hero-location">MOHALI <span/> CHANDIGARH <span/> PANCHKULA</div>
       </div>
-      <div className="hero-visual" role="img" aria-label="Food and dining experience at Brar Buffet & Dhaba">
-        <div className="hero-visual-note"><span>BRAR BUFFET & DHABA</span><strong>Good food. Warm company.</strong></div>
-      </div>
+      
       <a href="#welcome" className="scroll-cue"><ArrowDown size={15}/> SCROLL TO EXPLORE</a>
     </section>
 
     <section className="welcome-section section-pad" id="welcome">
       <div className="welcome-intro"><p className="eyebrow">WELCOME TO BRAR</p><h2>Hospitality with<br/><em>a legacy.</em></h2></div>
-      <div className="welcome-copy"><p className="lead">A hospitality legacy shaped by one founder.</p><p>Founded by Gurdarshan Singh Brar, Brar is rooted in Mohali and built around good food, thoughtful service and memorable experiences.</p><Link href="/about" className="text-link">Explore our story <ArrowUpRight size={16}/></Link></div>
+      <div className="welcome-copy"><p className="lead">A hospitality legacy shaped by one founder.</p><p>Founded by Gurdarshan Singh Brar, Brar is rooted in Mohali and built around good food, thoughtful service and memorable experiences.</p><Link href="/about" className="text-link">Explore our story <ArrowUpRight size={16}/></Link><div className="welcome-inline-photo" role="img" aria-label="Warm Brar restaurant dining interior"/></div>
     </section>
 
     <section className="experience-section">
-      <div className="experience-image" role="img" aria-label="Restaurant buffet experience"><div className="image-caption">MADE FOR SHARING</div></div>
       <div className="experience-copy">
         <p className="eyebrow eyebrow-light">THE BRAR EXPERIENCE</p><h2>Two ways to<br/><em>enjoy.</em></h2>
         <div className="experience-options">
@@ -35,23 +32,12 @@ export default function HomePage() {
       </div>
     </section>
 
-
-    <section className="photo-gallery section-pad">
-      <div className="gallery-heading"><div><p className="eyebrow">A TASTE OF BRAR</p><h2>Good food, <em>beautiful moments.</em></h2></div><p>From our dining spaces to the dishes we love serving, every visit is made to be enjoyed together.</p></div>
-      <div className="gallery-grid">
-        <figure className="gallery-tile gallery-tall"><div className="gallery-photo gallery-interior-two"/><figcaption>Warm spaces to gather</figcaption></figure>
-        <figure className="gallery-tile"><div className="gallery-photo gallery-food-starter"/><figcaption>Freshly served favourites</figcaption></figure>
-        <figure className="gallery-tile"><div className="gallery-photo gallery-interior-three"/><figcaption>Made for celebrations</figcaption></figure>
-        <figure className="gallery-tile gallery-wide"><div className="gallery-photo gallery-interior-four"/><figcaption>The Brar dining experience</figcaption></figure>
-      </div>
-    </section>
-
     <section className="gather-section section-pad">
       <div className="gather-heading"><p className="eyebrow">BEYOND THE EVERYDAY</p><h2>Make room for<br/><em>togetherness.</em></h2></div>
       <div className="gather-grid">
-        <article><Users/><h3>Birthday parties</h3><p>Celebrate with family and friends.</p></article>
-        <article><Sparkles/><h3>Kitty parties</h3><p>Easy, sociable gatherings with friends.</p></article>
-        <article><Utensils/><h3>Family get-togethers</h3><p>Warm tables for every generation.</p></article>
+        <article className="gather-card gather-birthday"><div className="gather-photo" role="img" aria-label="Brar restaurant celebration space"/></article>
+        <article className="gather-card gather-kitty"><div className="gather-photo" role="img" aria-label="Brar dining room"/></article>
+        <article className="gather-card gather-family"><div className="gather-photo" role="img" aria-label="Brar restaurant seating"/></article>
       </div>
       <Link href="/contact" className="text-link">Plan your visit <ArrowUpRight size={16}/></Link>
     </section>
