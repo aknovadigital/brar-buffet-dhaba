@@ -149,7 +149,7 @@ function PhotoPanel({ kind }: { kind: string }) {
     dish: "/images/food-momos.webp",
     dining: "/images/interior-03.webp"
   };
-  return <div className="about-photo" role="img" aria-label="Restaurant and food photography" style={{ backgroundImage: `url("${images[kind] || images.food}")` }} />;
+  return <div className="about-photo" role="img" aria-label="Restaurant and food photography" style={{ backgroundImage: `url("/brar-buffet-dhaba${images[kind] || images.food}")` }} />;
 }
 
 function PageContent({ page }: { page: Page }) {
