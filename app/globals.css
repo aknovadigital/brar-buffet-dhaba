@@ -260,14 +260,14 @@ body:has(.about-pdf-scroll) .site-footer { display:none; }
 
 @media(max-width:800px) {
   .about-pdf-page {
-    height:auto;
-    min-height:0;
-    padding:0;
+    height:calc(100svh - 70px);
+    min-height:560px;
+    padding:0 8px;
   }
   .about-pdf-page img {
     width:100%;
-    height:auto;
-    max-height:none;
+    height:100%;
+    max-height:100%;
     object-fit:contain;
   }
   body:has(.about-pdf-scroll) .site-header { position:sticky; }
