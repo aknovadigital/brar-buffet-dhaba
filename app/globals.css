@@ -435,3 +435,187 @@ body:has(.about-pdf-scroll) .site-footer { display:none; }
   .gather-grid { grid-template-columns:1fr; gap:14px; }
   .gather-card { min-height:300px; }
 }
+
+
+/* ------------------------------------------------------------------
+   Global readability, proportional layouts and story-page photography
+   ------------------------------------------------------------------ */
+:root {
+  --body-on-wine:#F2E8DA;
+  --body-on-ivory:#5D463D;
+  --label-on-wine:#D9BE91;
+}
+body { color:var(--body-on-ivory); }
+p { text-wrap:pretty; }
+img { max-width:100%; }
+button,a { -webkit-tap-highlight-color:transparent; }
+
+/* Bring supporting copy up to accessible contrast on burgundy pages. */
+.wine-slide .about-copy-panel>p,
+.wine-slide .about-column-grid p,
+.wine-slide .connect-panel p,
+.wine-slide .about-column-grid article p,
+.wine-slide .about-stat span,
+.wine-slide .about-stat p {
+  color:var(--body-on-wine);
+}
+.wine-slide .about-column-grid h3,
+.wine-slide .about-column-grid article strong,
+.wine-slide .connect-panel strong {
+  color:#FFF4E7;
+}
+.wine-slide .mini-label,
+.wine-slide .about-page-topline,
+.wine-slide .about-page-footer {
+  color:var(--label-on-wine);
+}
+.ivory-slide .about-copy-panel>p,
+.ivory-slide .about-column-grid p,
+.ivory-slide .connect-panel p {
+  color:#5D463D;
+}
+.ivory-slide .mini-label { color:#76552F; }
+.about-column-grid h3 { color:#651D2C; }
+.about-column-grid p { font-size:15px; line-height:1.8; }
+.about-copy-panel>p { color:#5D463D; font-size:17px; line-height:1.85; }
+.about-copy-panel ul { color:#5D463D; }
+.about-progress { color:#D7BC90; }
+.about-page-topline { color:#D7BC90; font-size:10px; }
+.about-page-number { color:#D7BC90; }
+
+/* Photo panels: interiors fill their frame; food remains upright and fully visible. */
+.about-photo {
+  min-width:0;
+  min-height:0;
+  width:100%;
+  height:100%;
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:cover;
+}
+.about-photo-food,
+.about-photo-food-detail,
+.about-photo-dish,
+.about-photo-food-rice {
+  background-size:contain;
+  background-repeat:no-repeat;
+  background-position:center center;
+}
+.wine-slide .about-photo-food,
+.wine-slide .about-photo-food-detail,
+.wine-slide .about-photo-dish,
+.wine-slide .about-photo-food-rice { background-color:#4A1420; }
+.ivory-slide .about-photo-food,
+.ivory-slide .about-photo-food-detail,
+.ivory-slide .about-photo-dish,
+.ivory-slide .about-photo-food-rice { background-color:#F5EDDF; }
+
+/* Split layouts reserve a real image column on every page with a visual. */
+.about-slide {
+  height:auto;
+  min-height:calc(100svh - 82px);
+  overflow:hidden;
+  align-items:stretch;
+}
+.about-slide.has-visual .about-photo {
+  grid-column:2;
+  grid-row:1;
+  min-height:calc(100svh - 82px);
+}
+.about-slide.has-visual .about-wide-copy {
+  grid-column:1;
+  grid-row:1;
+  width:100%;
+  min-width:0;
+  padding:clamp(55px,8vh,105px) clamp(28px,5vw,76px);
+}
+.about-slide.has-visual .connect-panel { grid-column:1; }
+.about-slide.has-visual .about-column-grid.three,
+.about-slide.has-visual .about-column-grid.four {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px 22px;
+}
+.about-slide.has-visual .connect-panel .about-column-grid {
+  grid-template-columns:1fr;
+}
+.about-slide.has-visual .about-column-grid article {
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+.about-slide.has-visual .about-copy-panel {
+  min-width:0;
+  padding:clamp(55px,8vh,105px) clamp(28px,5vw,76px);
+}
+.about-slide.has-visual .brand-panel h2 {
+  font-size:clamp(38px,4vw,62px);
+}
+.about-slide.has-visual .about-wide-copy h2,
+.about-slide.has-visual .about-copy-panel h2 {
+  font-size:clamp(36px,4.1vw,60px);
+  overflow-wrap:break-word;
+}
+.about-slide.has-visual .about-page-number { right:22px; }
+
+/* Avoid fixed viewport heights clipping text when browser zoom changes. */
+@media(min-width:801px) {
+  .about-slide {
+    min-height:clamp(680px,calc(100svh - 82px),1080px);
+  }
+  .about-slide.has-visual .about-photo {
+    min-height:clamp(680px,calc(100svh - 82px),1080px);
+  }
+  .about-slide.has-visual .about-copy-panel,
+  .about-slide.has-visual .about-wide-copy {
+    align-self:center;
+  }
+}
+@media(max-width:800px) {
+  .about-slide {
+    height:auto;
+    min-height:0;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto auto;
+    overflow:visible;
+  }
+  .about-slide.has-visual .about-photo {
+    grid-column:1;
+    grid-row:1;
+    width:100%;
+    min-height:clamp(260px,48svh,440px);
+    height:clamp(260px,48svh,440px);
+  }
+  .about-slide.has-visual .about-copy-panel,
+  .about-slide.has-visual .about-wide-copy,
+  .about-slide.has-visual .connect-panel {
+    grid-column:1;
+    grid-row:2;
+    width:100%;
+    padding:42px 26px 54px;
+    min-height:0;
+    align-self:auto;
+  }
+  .about-slide.has-visual .about-column-grid.three,
+  .about-slide.has-visual .about-column-grid.four {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .about-slide.has-visual .connect-panel .about-column-grid {
+    grid-template-columns:1fr;
+  }
+  .about-slide.has-visual .about-copy-panel h2,
+  .about-slide.has-visual .about-wide-copy h2 {
+    font-size:clamp(32px,8vw,44px);
+    line-height:1.08;
+  }
+  .about-slide.has-visual .about-column-grid p,
+  .about-slide.has-visual .about-copy-panel>p {
+    font-size:14px;
+    line-height:1.75;
+  }
+  .about-photo-food,
+  .about-photo-food-detail,
+  .about-photo-dish,
+  .about-photo-food-rice {
+    background-size:contain;
+  }
+  .about-progress { display:none; }
+}
