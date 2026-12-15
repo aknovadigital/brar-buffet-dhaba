@@ -7,6 +7,7 @@ type Page = {
   layout: string;
   tone?: string;
   visual?: string;
+  imageLeft?: boolean;
   subtitle?: string;
   secondTitle?: string;
   secondSubtitle?: string;
@@ -46,7 +47,7 @@ const pages: Page[] = [
     ]
   },
   {
-    number: "04", label: "OUR PHILOSOPHY", title: "The principles behind every plate", layout: "principles", visual: "service",
+    number: "04", imageLeft: true, label: "OUR PHILOSOPHY", title: "The principles behind every plate", layout: "principles", visual: "service",
     columns: [
       ["Fresh ingredients", "Fresh ingredients sit at the heart of every dish we prepare and serve."],
       ["Strict hygiene standards", "Hygiene is treated as a standard in every kitchen, every event and every service."],
@@ -69,7 +70,7 @@ const pages: Page[] = [
     note: "Capacity scales from intimate gatherings to weddings with thousands of guests."
   },
   {
-    number: "07", label: "CUISINES", title: "A world of cuisines, customised for you",
+    number: "07", imageLeft: true, label: "CUISINES", title: "A world of cuisines, customised for you",
     cuisines: ["Punjabi", "Mughlai", "Chinese", "Thai", "Italian"],
     note: "Every menu is customisable, so the mix suits your guests and your occasion.", layout: "list", visual: "food-detail"
   },
@@ -90,7 +91,7 @@ const pages: Page[] = [
     note: "Every event is planned around your guests, your venue and your budget."
   },
   {
-    number: "10", label: "SECTION · RESTAURANT", title: "Brar Buffet & Dhaba",
+    number: "10", imageLeft: true, label: "SECTION · RESTAURANT", title: "Brar Buffet & Dhaba",
     body: "Our restaurant brand, with two dine-in outlets in Mohali, serving a pure-vegetarian buffet and à la carte dining.",
     extraTitle: "Two dine-in outlets in Mohali", extra: "Sector 61 and Sector 60", layout: "brand-light", visual: "restaurant"
   },
@@ -102,7 +103,7 @@ const pages: Page[] = [
     ]
   },
   {
-    number: "12", label: "SIGNATURE DISHES", title: "Punjabi favourites", layout: "split-list", visual: "dish",
+    number: "12", imageLeft: true, label: "SIGNATURE DISHES", title: "Punjabi favourites", layout: "split-list", visual: "dish",
     bullets: ["Dal Makhani", "Paneer Tikka Butter Masala", "Kadhai Paneer", "Sarson Ka Saag", "Stuffed Tandoori Paranthas: Aloo, Gobhi and Paneer", "Hot Gulab Jamun"]
   },
   {
@@ -215,6 +216,6 @@ function PageContent({ page }: { page: Page }) {
 export default function AboutPage() {
   return <div className="about-story">
     <div className="about-progress"><span>OUR STORY</span><span>15 PAGES</span></div>
-    {pages.map(page => <section key={page.number} className={`about-slide ${page.layout} ${page.tone === "wine" ? "wine-slide" : "ivory-slide"}`}><PageContent page={page}/></section>)}
+    {pages.map(page => <section key={page.number} className={`about-slide ${page.layout} ${page.tone === "wine" ? "wine-slide" : "ivory-slide"} ${page.imageLeft ? "image-left" : ""}`}><PageContent page={page}/></section>)}
   </div>;
 }
