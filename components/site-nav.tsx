@@ -16,7 +16,7 @@ export default function SiteNav() {
   const [open, setOpen] = useState(false);
   return <header className="site-header">
     <Link href="/" className="brand-lockup" aria-label="Brar Buffet & Dhaba home">
-      <img src="/images/brar-logo.webp" alt="Brar Buffet & Dhaba — A Unit of Brar Caterers" className="brand-logo" />
+      <img src="/brar-buffet-dhaba/images/brar-logo.webp" alt="Brar Buffet & Dhaba — A Unit of Brar Caterers" className="brand-logo" />
     </Link>
     <nav className="desktop-nav" aria-label="Main navigation">
       {links.map(link => <Link key={link.href} href={link.href} className={pathname === link.href ? "nav-link active" : "nav-link"}>{link.label}</Link>)}
