@@ -43,7 +43,7 @@ h1 em,h2 em { color:var(--gold); font-weight:400; }
 .hero-actions { display:flex; align-items:center; gap:28px; margin-top:20px; flex-wrap:wrap; }
 .hero-location { margin-top:auto; padding-top:65px; color:#D4BD9A; font-size:8px; letter-spacing:.22em; display:flex; gap:12px; align-items:center; }
 .hero-location span { width:3px; height:3px; border-radius:50%; background:var(--gold); }
-.hero-visual { margin:25px 25px 25px 0; min-height:630px; position:relative; background:linear-gradient(180deg,rgba(56,20,23,.02),rgba(56,20,23,.5)),url("/images/interior-01.webp") center/cover; }
+.hero-visual { margin:25px 25px 25px 0; min-height:630px; position:relative; background:linear-gradient(180deg,rgba(56,20,23,.02),rgba(56,20,23,.5)),url("/brar-buffet-dhaba/images/interior-01.webp") center/cover; }
 .hero-visual:after { content:""; position:absolute; inset:16px; border:1px solid rgba(239,220,183,.45); pointer-events:none; }
 .hero-visual-note { position:absolute; bottom:55px; left:45px; z-index:1; color:white; display:flex; flex-direction:column; gap:9px; }
 .hero-visual-note span { font-size:8px; letter-spacing:.25em; color:#F0D4A1; }
@@ -59,7 +59,7 @@ h1 em,h2 em { color:var(--gold); font-weight:400; }
 .welcome-copy p:not(.lead) { color:#806C60; line-height:1.9; font-size:14px; margin-bottom:28px; }
 
 .experience-section { display:grid; grid-template-columns:50% 50%; min-height:670px; background:var(--burgundy); color:var(--ivory); }
-.experience-image { position:relative; background:url("/images/food-rice.webp") center/cover; min-height:580px; }
+.experience-image { position:relative; background:url("/brar-buffet-dhaba/images/food-rice.webp") center/cover; min-height:580px; }
 .image-caption { position:absolute; bottom:32px; left:35px; font-size:9px; letter-spacing:.22em; color:white; }
 .experience-copy { padding:85px 9vw 80px 7vw; }
 .experience-copy h2 { font-size:clamp(47px,5vw,70px); line-height:1; margin:18px 0 40px; }
