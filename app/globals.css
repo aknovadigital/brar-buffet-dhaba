@@ -1410,3 +1410,7 @@ img { height: auto; }
 .about-page .about-timeline strong { display:block; font-size:clamp(46px,6vw,84px); line-height:1.1; padding-bottom:18px; border-bottom:1px solid #B99A69; }
 .about-page .about-timeline h3 { margin-top:18px; }
 .about-page > section:nth-of-type(odd) .button-gold { color:#42131C; }
+
+/* Two section background colours only on About page. */
+.about-page > section:nth-of-type(odd), .about-page > section:nth-of-type(3) { background-color:#42131C!important; }
+.about-page > section:nth-of-type(even) { background-color:#F5EDDF!important; }
