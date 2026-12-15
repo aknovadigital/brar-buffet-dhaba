@@ -1414,3 +1414,13 @@ img { height: auto; }
 /* Two section background colours only on About page. */
 .about-page > section:nth-of-type(odd), .about-page > section:nth-of-type(3) { background-color:#42131C!important; }
 .about-page > section:nth-of-type(even) { background-color:#F5EDDF!important; }
+
+/* Location cards matching the brochure reference. */
+.about-page .about-locations .about-location-grid { gap:clamp(16px,3vw,32px); align-items:stretch; }
+.about-page .about-locations .about-location-grid article { background:#EFE3D0; border:0; border-radius:6px; padding:clamp(20px,2.5vw,32px); min-height:300px; display:flex; flex-direction:column; align-items:flex-start; }
+.about-page .about-locations .about-location-grid span { color:#79542D; font-weight:600; letter-spacing:.13em; line-height:1.5; }
+.about-page .about-locations .about-location-grid h3 { width:100%; margin:12px 0 14px; padding-bottom:12px; border-bottom:1px solid #B99A69; }
+.about-page .about-locations .about-location-grid p { margin:0 0 30px; line-height:1.7; flex:1; }
+.about-page .about-locations .about-location-grid a { font-family:Georgia,serif; font-weight:600; text-decoration:none; margin:5px 0 0; }
+.about-page .about-locations .about-location-grid a:hover { text-decoration:underline; }
+@media(max-width:800px){.about-page .about-locations .about-location-grid article { min-height:0; padding:25px; }.about-page .about-locations .about-location-grid p { margin-bottom:20px; }}
