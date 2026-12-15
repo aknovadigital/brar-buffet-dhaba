@@ -29,10 +29,10 @@ export default function AboutPage() {
         </div>
         <p className="about-region">Mohali · Chandigarh · Panchkula</p>
       </div>
-      <Photo src={`${imageBase}/pdf-buffet-spread.webp`} alt="Buffet spread photographed for the original Brar brochure"/>
+      <Photo src={`${imageBase}/about-1.webp`} alt="Buffet spread photographed for the original Brar brochure"/>
     </section>
 
-    <Split id="story" eyebrow="OUR STORY" title={<>A hospitality legacy shaped<br/>by one founder</>} src={`${imageBase}/interior-01.webp`} alt="Wide view of the Brar dining room">
+    <Split id="story" eyebrow="OUR STORY" title={<>A hospitality legacy shaped<br/>by one founder</>} src={`${imageBase}/about-2.webp`} alt="Wide view of the Brar dining room">
       <p className="about-lead">Brar was founded by Gurdarshan Singh Brar, whose commitment to good food, thoughtful service and memorable experiences shapes both businesses today.</p>
       <p>Two distinct hospitality businesses, rooted in Mohali and serving the Tricity.</p>
     </Split>
@@ -55,10 +55,10 @@ export default function AboutPage() {
           <article><h3>Customisable menus, fair pricing</h3><p>Menus are shaped around your guests, with competitive, value-conscious pricing.</p></article>
         </div>
       </div>
-      <Photo src={`${imageBase}/food-momos.webp`} alt="Freshly prepared momos from Brar"/>
+      <Photo src={`${imageBase}/about-4.webp`} alt="Live cooking station at Brar"/>
     </section>
 
-    <Split id="catering" eyebrow="SECTION · CATERING" title={<>Brar Catering</>} src={`${imageBase}/interior-01.webp`} alt="Brar hospitality and service">
+    <Split id="catering" eyebrow="SECTION · CATERING" title={<>Brar Catering</>} src={`${imageBase}/about-5.webp`} alt="Brar catering setup">
       <p className="about-lead">Our full-service catering brand, founded by Gurdarshan Singh Brar in 1997 at SCF-22, Phase 5, Mohali.</p>
     </Split>
 
@@ -72,7 +72,7 @@ export default function AboutPage() {
       <div className="about-minimum"><strong>100</strong><p>Guests is the minimum for a catering order.<br/>Capacity scales from intimate gatherings to weddings with thousands of guests.</p></div>
     </section>
 
-    <Split eyebrow="CUISINES" title={<>A world of cuisines,<br/>customised for you</>} src={`${imageBase}/brar-food-momos-landscape.webp`} alt="Food selection from the Brar brochure" reverse>
+    <Split eyebrow="CUISINES" title={<>A world of cuisines,<br/>customised for you</>} src={`${imageBase}/about-7.webp`} alt="Food selection from the Brar brochure" reverse>
       <ul className="about-cuisine-list"><li>Punjabi</li><li>Mughlai</li><li>Chinese</li><li>Thai</li><li>Italian</li></ul>
       <p>Every menu is customisable, so the mix suits your guests and your occasion.</p>
     </Split>
@@ -81,7 +81,7 @@ export default function AboutPage() {
       <div className="about-copy"><Eyebrow>EXPERIENCE</Eyebrow><h2>More than a buffet</h2><p className="about-lead">Interactive stations bring the kitchen to your guests.</p>
         <ul className="about-list"><li>Live pasta station</li><li>Sizzling wok station</li><li>Chaat station</li><li>Hot jalebi station</li><li>Mocktail bars</li><li>Food layout design</li><li>Optional DJs and jugglers</li></ul>
       </div>
-      <Photo src={`${imageBase}/pdf-buffet-spread.webp`} alt="The original Brar brochure buffet spread"/>
+      <Photo src={`${imageBase}/about-8.webp`} alt="The original Brar brochure buffet spread"/>
     </section>
 
     <section className="about-wide about-paper">
@@ -95,27 +95,27 @@ export default function AboutPage() {
       <p className="about-banner">Every event is planned around your guests, your venue and your budget.</p>
     </section>
 
-    <Split id="restaurant" eyebrow="SECTION · RESTAURANT" title={<>Brar Buffet &amp; Dhaba</>} src={`${imageBase}/interior-01.webp`} alt="Brar Buffet and Dhaba restaurant interior">
+    <Split id="restaurant" eyebrow="SECTION · RESTAURANT" title={<>Brar Buffet &amp; Dhaba</>} src={`${imageBase}/about-10.webp`} alt="Momos served at Brar">
       <p className="about-lead">Our restaurant brand, with two dine-in outlets in Mohali, serving a pure-vegetarian buffet and à la carte dining.</p>
       <p>Two dine-in outlets in Mohali: Sector 61 and Sector 60.</p>
     </Split>
 
-    <section className="about-split about-wine about-reverse">
+    <section className="about-split about-wine about-text-only">
       <div className="about-copy"><Eyebrow>DINING MODEL</Eyebrow><h2>Two ways to enjoy</h2>
         <div className="about-principles two">
           <article><h3>Unlimited buffet</h3><span>Pure-vegetarian lunch and dinner</span><p>Eat as much as you like from a wide, freshly served spread of pure-vegetarian dishes.</p></article>
           <article><h3>À la carte dining</h3><span>Order from the menu, your way</span><p>A traditional sit-down meal, choose what you like and enjoy it at your own pace.</p></article>
         </div>
       </div>
-      <Photo src={`${imageBase}/food-dal.webp`} alt="Freshly served vegetarian dal from Brar"/>
+      
     </section>
 
-    <Split eyebrow="SIGNATURE DISHES" title={<>Punjabi favourites</>} src={`${imageBase}/pdf-buffet-spread.webp`} alt="Brar brochure buffet spread">
+    <Split eyebrow="SIGNATURE DISHES" title={<>Punjabi favourites</>} src={`${imageBase}/about-12.webp`} alt="Decorative food display at Brar">
       <ul className="about-dish-list"><li>Dal Makhani</li><li>Paneer Tikka Butter Masala</li><li>Kadhai Paneer</li><li>Sarson Ka Saag</li><li>Stuffed Tandoori Paranthas: Aloo, Gobhi and Paneer</li><li>Hot Gulab Jamun</li></ul>
     </Split>
 
-    <section className="about-wide about-paper">
-      <Eyebrow>DINING BEYOND THE EVERYDAY</Eyebrow><h2>Beyond the everyday</h2>
+    <section className="about-wide about-paper about-beyond-photo">
+      <div className="about-beyond-copy"><Eyebrow>DINING BEYOND THE EVERYDAY</Eyebrow><h2>Beyond the everyday</h2>
       <div className="about-cards-three">
         <article><h3>Dine-in</h3><p>Relaxed meals at our Mohali outlets.</p></article>
         <article><h3>Takeaway</h3><p>Pack up your favourites to enjoy at home.</p></article>
@@ -123,7 +123,7 @@ export default function AboutPage() {
         <article><h3>Birthday parties</h3><p>Celebrate with family and friends.</p></article>
         <article><h3>Kitty parties</h3><p>Easy, sociable gatherings with friends.</p></article>
         <article><h3>Family get-togethers</h3><p>Warm tables for every generation.</p></article>
-      </div>
+      </div></div><Photo src={`${imageBase}/about-13.webp`} alt="Dessert counter at Brar"/>
     </section>
 
     <section id="locations" className="about-wide about-locations">
