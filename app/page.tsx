@@ -4,7 +4,7 @@ import { ArrowUpRight, Utensils, Users, PartyPopper } from "lucide-react";
 
 const base = "/brar-buffet-dhaba/images";
 function Photo({src,alt,className=""}:{src:string;alt:string;className?:string}) {
-  return <div className={`home-photo ${className}`}><Image src={`${base}/${src}`} alt={alt} fill sizes="(max-width: 800px) 100vw, 52vw" /></div>;
+  return <div className={`home-photo ${className}`}><Image unoptimized src={src.startsWith("https://") ? src : `${base}/${src}`} alt={alt} fill sizes="(max-width: 800px) 100vw, 52vw" /></div>;
 }
 
 export default function HomePage() {
@@ -54,9 +54,9 @@ export default function HomePage() {
         <p>Good food makes every gathering feel special — from family get-togethers to birthdays and kitty parties.</p>
       </div>
       <div className="brar-gather-grid">
-        <article><Photo src="interior-02.webp" alt="Brar restaurant seating and dining interior"/><h3>Family get-togethers</h3><p>Warm tables for every generation.</p></article>
-        <article><Photo src="interior-02.webp" alt="Restaurant seating for celebrations"/><h3>Birthday celebrations</h3><p>Celebrate with family and friends.</p></article>
-        <article><Photo src="interior-03.webp" alt="Brar restaurant interior for group dining"/><h3>Kitty parties</h3><p>Easy, sociable gatherings with friends.</p></article>
+        <article><Photo src="https://images.pexels.com/photos/8818741/pexels-photo-8818741.jpeg?w=1000" alt="Illustrative stock photo of a family gathering"/><h3>Family get-togethers</h3><p>Warm tables for every generation.</p></article>
+        <article><Photo src="https://images.pexels.com/photos/7180895/pexels-photo-7180895.jpeg?w=1000" alt="Illustrative stock photo of a birthday celebration"/><h3>Birthday celebrations</h3><p>Celebrate with family and friends.</p></article>
+        <article><Photo src="https://images.pexels.com/photos/16583022/pexels-photo-16583022.jpeg?w=1000" alt="Illustrative stock photo of women celebrating together"/><h3>Kitty parties</h3><p>Easy, sociable gatherings with friends.</p></article>
       </div>
       <Link href="/contact" className="text-link">Plan your visit <ArrowUpRight size={17}/></Link>
     </section>
