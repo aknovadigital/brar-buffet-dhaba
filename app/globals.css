@@ -719,10 +719,10 @@ p { color: inherit; }
 }
 .experience-section {
   background-image:
-    linear-gradient(90deg, rgba(67,18,31,.78) 0%, rgba(67,18,31,.58) 54%, rgba(67,18,31,.18) 100%),
-    url("/brar-buffet-dhaba/images/brar-food-momos-landscape.webp");
+    linear-gradient(90deg, rgba(67,18,31,.82) 0%, rgba(67,18,31,.64) 48%, rgba(67,18,31,.16) 100%),
+    url("/brar-buffet-dhaba/images/about/about-page-08.webp");
   background-position: center center, right center;
-  background-size: 100% 100%, auto 100%;
+  background-size: 100% 100%, 200% 100%;
   background-repeat: no-repeat;
   background-color: #4A1420;
 }
