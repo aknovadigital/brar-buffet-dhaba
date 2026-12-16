@@ -48,7 +48,7 @@ export default function HomePage() {
         </div>
         <Link href="#buffet" className="button button-gold">View buffet details <ArrowUpRight size={17}/></Link>
       </div>
-      <Photo src="interior-01.webp" alt="Brar restaurant dining room" className="brar-experience-image"/>
+      <Photo src="food-rice-close.webp" alt="A bowl of seasoned vegetable rice with fresh herbs" className="brar-experience-image"/>
     </section>
 
     <section id="buffet" className="home-buffet-pricing section-pad">

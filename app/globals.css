@@ -720,7 +720,7 @@ p { color: inherit; }
 .experience-section {
   background-image:
     linear-gradient(90deg, rgba(67,18,31,.82) 0%, rgba(67,18,31,.64) 48%, rgba(67,18,31,.16) 100%),
-    url("/images/about/about-page-08.webp");
+    url("/images/food-rice-bowl.webp");
   background-position: center center, right center;
   background-size: 100% 100%, 200% 100%;
   background-repeat: no-repeat;
