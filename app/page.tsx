@@ -48,7 +48,10 @@ export default function HomePage() {
         </div>
         <Link href="#buffet" className="button button-gold">View buffet details <ArrowUpRight size={17}/></Link>
       </div>
-      <Photo src="food-rice-close.webp" alt="A bowl of seasoned vegetable rice with fresh herbs" className="brar-experience-image"/>
+      <figure className="home-photo brar-experience-image">
+        <Image unoptimized src="/images/restaurant-buffet.webp" alt="Illustration of a vegetarian buffet beside set dining tables in a warmly lit restaurant" fill sizes="(max-width: 800px) 100vw, 50vw" />
+        <figcaption>AI illustration</figcaption>
+      </figure>
     </section>
 
     <section id="buffet" className="home-buffet-pricing section-pad">
