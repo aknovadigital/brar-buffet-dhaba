@@ -1241,7 +1241,7 @@ img { height: auto; }
 .about-cards-four h3 { margin-top:0; }
 .about-banner { text-align:center; background:#651D2C; color:#F5EDDF!important; padding:25px; margin:36px 0 0; font:19px Georgia,serif!important; }
 .about-dish-list { margin-top:0; }
-.about-location-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.about-location-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 .about-location-grid article { border-top:1px solid #B99A69; padding:22px 14px 0 0; }
 .about-location-grid h3 { color:#651D2C; font:25px Georgia,serif; margin:15px 0; }
 .about-location-grid a,.about-connect-grid a { color:#651D2C; display:inline-block; margin:6px 12px 0 0; text-decoration:underline; text-underline-offset:4px; }
@@ -1452,4 +1452,9 @@ figure.brar-experience-image { margin:0; }
 }
 @media(max-width:800px) {
   figure.brar-experience-image { min-height:0; aspect-ratio:4/3; width:100%; }
+}
+
+.about-page .about-copy p + p, .about-page .about-copy p + a { margin-top:1.25rem; }
+@media (max-width:480px) {
+  .about-page .about-brand-pair { grid-template-columns:1fr; }
 }
